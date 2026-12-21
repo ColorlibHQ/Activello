@@ -1,0 +1,905 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Activello Theme\n"
+"Report-Msgid-Bugs-To: https://colorlib.com/\n"
+"POT-Creation-Date: 2026-08-10T12:17:12+00:00\n"
+"PO-Revision-Date: 2017-02-19 17:45+0100\n"
+"Last-Translator: Tsakman <info@tsakman.gr>\n"
+"Language-Team: colorlib <info@colorlib.com>\n"
+"Language: el_GR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 1.8.7.1\n"
+"X-Poedit-Basepath: .\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Poedit-KeywordsList: "
+"_e;__;esc_attr__;esc_html__;esc_html_e;esc_attr_x:1,2c;_nx:4c,1,2;_n:1,2\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPath-1: ..\n"
+
+#. Theme Name of the theme
+#: style.css
+#, fuzzy
+msgid "Activello"
+msgstr "Επιλογές Activello"
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://colorlib.com/wp/themes/activello/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid ""
+"Activello is a creative and modern WordPress blog theme. It's perfect for "
+"personal blogs, magazines, newspapers, and other editorial projects. The "
+"theme is fully responsive and Retina ready. It has a clean and modern design "
+"with a focus on typography and usability."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Colorlib"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://colorlib.com"
+msgstr ""
+
+#: 404.php:15
+msgid "Oops! That page can&rsquo;t be found."
+msgstr "Ωπ! Η σελίδα αυτή δε μπορεί να βρεθεί."
+
+#: 404.php:19
+msgid ""
+"It looks like nothing was found at this location. Maybe try one of the links "
+"below or a search?"
+msgstr ""
+"Φαίνεται πως δε βρέθηκε τίποτα εδώ. Μήπως να δοκιμάζατε κάποιον από τους "
+"παρακάτω συνδέσμους ή μια καινούργια αναζήτηση ;"
+
+#: 404.php:25 inc/widgets/class-activello-recent-posts.php:15
+#: inc/widgets/class-activello-recent-posts.php:92
+msgid "Recent Posts"
+msgstr "Πρόσφατα Μηνύματα"
+
+#: 404.php:31
+msgid "Most Used Categories"
+msgstr "Πιο Συχνές Κατηγορίες"
+
+#. translators: %1$s: smiley
+#: 404.php:52
+#, php-format
+msgid "Try looking in the monthly archives. %1$s"
+msgstr "Προσπαθήστε να αναζητήσετε στα μηνιαία αρχεία. %1$s"
+
+#: 404.php:53 archive.php:70 sidebar.php:29
+msgid "Archives"
+msgstr "Αρχεία"
+
+#: 404.php:58
+msgid "Tags"
+msgstr "Ετικέτες"
+
+#. translators: %s: author name
+#: archive.php:28
+#, php-format
+msgid "Author: %s"
+msgstr "Συντάκτης: %s"
+
+#. translators: %s: day
+#: archive.php:32
+#, php-format
+msgid "Day: %s"
+msgstr "Ημέρα: %s"
+
+#. translators: %s: month
+#: archive.php:36
+#, php-format
+msgid "Month: %s"
+msgstr "Μήνας: %s"
+
+#. translators: %s: month
+#: archive.php:36
+msgctxt "monthly archives date format"
+msgid "F Y"
+msgstr ""
+
+#. translators: %s: year
+#: archive.php:40
+#, php-format
+msgid "Year: %s"
+msgstr "Έτος: %s"
+
+#. translators: %s: year
+#: archive.php:40
+msgctxt "yearly archives date format"
+msgid "Y"
+msgstr ""
+
+#: archive.php:43
+msgid "Asides"
+msgstr "Παραλειπόμενα"
+
+#: archive.php:46
+msgid "Galleries"
+msgstr "Συλλογές"
+
+#: archive.php:49
+msgid "Images"
+msgstr "Εικόνες"
+
+#: archive.php:52
+msgid "Videos"
+msgstr "Βίντεο"
+
+#: archive.php:55
+msgid "Quotes"
+msgstr "Αποσπάσματα"
+
+#: archive.php:58
+msgid "Links"
+msgstr "Σύνδεσμοι"
+
+#: archive.php:61
+msgid "Statuses"
+msgstr "Καταστάσεις"
+
+#: archive.php:64
+msgid "Audios"
+msgstr "Ήχοι"
+
+#: archive.php:67
+msgid "Chats"
+msgstr "Συζητήσεις"
+
+#. translators: %s: post title
+#: comments.php:31
+#, php-format
+msgctxt "comments title"
+msgid "One Reply to &ldquo;%s&rdquo;"
+msgstr ""
+
+#. translators: 1: number of comments, 2: post title
+#: comments.php:35
+#, php-format
+msgctxt "comments title"
+msgid "%1$s Reply to &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s Replies to &ldquo;%2$s&rdquo;"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:51 comments.php:70
+msgid "Comment navigation"
+msgstr "Σχόλιο πλοήγησης"
+
+#: comments.php:52 comments.php:71
+msgid "&larr; Older Comments"
+msgstr "&larr; Παλαιότερα Σχόλια"
+
+#: comments.php:53 comments.php:72
+msgid "Newer Comments &rarr;"
+msgstr "Πιο Καινούργια Σχόλια &rarr;"
+
+#: comments.php:82
+msgid "Comments are closed."
+msgstr "Δεν επιτρέπονται σχόλια."
+
+#: comments.php:93
+msgid "Name"
+msgstr "Όνομα"
+
+#: comments.php:97
+msgid "Email"
+msgstr "Email"
+
+#: comments.php:101
+msgid "Website"
+msgstr "Ιστοσελίδα"
+
+#: comments.php:110
+msgid "Post Reply"
+msgstr "Δημοσίευση Απάντησης"
+
+#: comments.php:112
+#, fuzzy
+msgctxt "comment form placeholder"
+msgid "Comment"
+msgstr "1 Σχόλιο"
+
+#: functions.php:86
+msgid "Primary Menu"
+msgstr "Κύριο Μενού"
+
+#: functions.php:164
+msgid "Sidebar"
+msgstr "Πλευρική Μπάρα"
+
+#: functions.php:315
+msgid "Left Sidebar"
+msgstr "Αριστερή Πλευρική Μπάρα "
+
+#: functions.php:316
+msgid "Right Sidebar"
+msgstr "Δεξιά Πλευρική Μπάρα "
+
+#: functions.php:317
+msgid "No Sidebar"
+msgstr "Χωρίς Πλευρική Μπάρα "
+
+#: functions.php:318
+msgid "Full Width"
+msgstr "Πλήρες πλάτος"
+
+#: functions.php:321
+msgid "Logo Only"
+msgstr "Μόνο Λογότυπο"
+
+#: functions.php:322
+msgid "Logo + Tagline"
+msgstr "Λογότυπο + Tagline"
+
+#: functions.php:323
+msgid "Title Only"
+msgstr "Μόνο Τίτλος"
+
+#: functions.php:324
+msgid "Title + Tagline"
+msgstr "Τίτλος + Tagline"
+
+#: functions.php:387
+#, fuzzy
+msgctxt "search placeholder"
+msgid "Search"
+msgstr "Αναζήτηση"
+
+#: functions.php:387 searchform.php:14
+msgctxt "submit button"
+msgid "Search"
+msgstr "Αναζήτηση"
+
+#: header.php:33
+msgid "Toggle navigation"
+msgstr "Εναλλαγή πλοήγησης"
+
+#: image.php:22
+msgid "<i class=\"fa fa-chevron-left\"></i> Previous"
+msgstr "<i class=\"fa fa-chevron-left\"></i> Προηγούμενο"
+
+#: image.php:23
+msgid "Next <i class=\"fa fa-chevron-right\"></i>"
+msgstr "Επόμενο <i class=\"fa fa-chevron-right\"></i>"
+
+#: image.php:80 template-parts/content-grid.php:41
+#: template-parts/content-page.php:26 template-parts/content-single.php:48
+#: template-parts/content.php:80
+msgid "Pages:"
+msgstr "Σελίδες:"
+
+#: inc/class-activello-nux-admin.php:62
+msgid "Thanks for installing Activello, you rock!"
+msgstr ""
+
+#: inc/class-activello-nux-admin.php:63
+msgid ""
+"Activello now support full width posts on homepage. If you have done this "
+"using custom CSS please go to Customizer -> Activello Options -> Layout "
+"Options -> Blog Posts Layout Options in order to have full width images."
+msgstr ""
+
+#: inc/class-activello-nux-admin.php:64
+msgid ""
+"Also in order to increase our theme speed we changed the images' sizes. In "
+"order to take advantage of this improvement you'll need to use Force "
+"Regenerate Thumbnails to regenerate all your image sizes."
+msgstr ""
+
+#: inc/class-activello-nux-admin.php:65
+msgid "Regenerate Thumbnails Now"
+msgstr ""
+
+#: inc/class-activello-nux-admin.php:65
+msgid "Activate Force Regenerate Thumbnails"
+msgstr ""
+
+#: inc/class-activello-nux-admin.php:65
+msgid "Install Force Regenerate Thumbnails"
+msgstr ""
+
+#: inc/class-activello-nux-admin.php:91
+msgid "Settings"
+msgstr ""
+
+#: inc/class-activello-nux-admin.php:102
+#: inc/welcome-screen/sections/actions-required.php:70
+#: inc/welcome-screen/sections/actions-required.php:133
+#: inc/welcome-screen/sections/recommended-plugins.php:53
+msgid "Activate"
+msgstr ""
+
+#: inc/class-activello-nux-admin.php:117
+msgid "Install now"
+msgstr ""
+
+#: inc/customizer.php:30
+msgid "Show"
+msgstr "Δείξε"
+
+#: inc/customizer.php:38
+msgid "Activello Options"
+msgstr "Επιλογές Activello"
+
+#: inc/customizer.php:39
+msgid "Panel to update activello theme options"
+msgstr "Πάνελ για την αναβάθμιση των επιλογών του θέματος activello"
+
+#: inc/customizer.php:45
+msgid "Content Options"
+msgstr "Επιλογές Περιεχομένου"
+
+#: inc/customizer.php:59
+msgid "Show post excerpts?"
+msgstr "Εμφάνιση αποσπάσματα μηνυμάτων"
+
+#: inc/customizer.php:73
+msgid "Show only one category in archives?"
+msgstr ""
+
+#: inc/customizer.php:85
+msgid "Display Comments on Static Pages?"
+msgstr "Εμφάνιση Σχόλιων για Στατικές Σελίδες;"
+
+#: inc/customizer.php:91
+msgid "Slider Options"
+msgstr ""
+
+#: inc/customizer.php:104
+msgid "Choose a category"
+msgstr ""
+
+#: inc/customizer.php:117
+#, fuzzy
+msgid "Limit posts"
+msgstr "Όριο Αριθμού Μηνυμάτων"
+
+#: inc/customizer.php:129
+msgid "Show Slider"
+msgstr ""
+
+#: inc/customizer.php:135
+msgid "Layout options"
+msgstr "Επιλογές διάταξης"
+
+#: inc/customizer.php:146
+msgid "Website Layout Options"
+msgstr "Επιλογές διάταξης ιστοσελίδας"
+
+#: inc/customizer.php:149
+msgid "Choose between different layout options to be used as default"
+msgstr ""
+"Επιλέξτε ανάμεσα σε διαφορετικές επιλογές διάταξης για να χρησιμοποιηθεί ως "
+"προεπιλογή"
+
+#: inc/customizer.php:158
+#, fuzzy
+msgid "Blog Posts Layout Options"
+msgstr "Επιλογές διάταξης ιστοσελίδας"
+
+#: inc/customizer.php:161
+msgid "Choose how you want your posts to look on the Blog Page"
+msgstr ""
+
+#: inc/customizer.php:163
+msgid "Two full width posts then half width posts"
+msgstr ""
+
+#: inc/customizer.php:164
+#, fuzzy
+msgid "Full width posts"
+msgstr "Πλήρες πλάτος"
+
+#: inc/customizer.php:173
+msgid "Accent Color"
+msgstr "Χρώμα τονισμού"
+
+#: inc/customizer.php:174 inc/customizer.php:184 inc/customizer.php:194
+msgid "Default used if no color is selected"
+msgstr "Χρησιμοποιείται η προεπιλογή αν δεν έχει επιλεγεί χρώμα"
+
+#: inc/customizer.php:183
+msgid "Social icon color"
+msgstr "Χρώμα social εικονιδίου"
+
+#: inc/customizer.php:193
+msgid "Social Icon:hover Color"
+msgstr "Social εικονίδιο:hover χρώμα"
+
+#: inc/customizer.php:200
+msgid "Footer"
+msgstr "Υποσέλιδο"
+
+#: inc/customizer.php:212
+msgid "Copyright Text"
+msgstr ""
+
+#: inc/customizer.php:218
+msgid "Other"
+msgstr "Άλλο"
+
+#: inc/extras.php:59
+msgid "Untitled"
+msgstr "Άτιτλο"
+
+#: inc/extras.php:76
+msgid ""
+"This post is password protected. To view it please enter your password below:"
+msgstr ""
+
+#: inc/extras.php:77
+msgid "Password:"
+msgstr "Κωδικός:"
+
+#: inc/extras.php:80
+msgid "Submit"
+msgstr "Υποβολή"
+
+#: inc/extras.php:159 template-parts/content-grid.php:32
+#: template-parts/content.php:65 template-parts/content.php:91
+msgid "Read More"
+msgstr "Διαβάστε Περισσότερα"
+
+#. translators: 1: link to Colorlib, 2: link to WordPress
+#: inc/extras.php:178
+#, php-format
+msgid "Theme by %1$s Powered by %2$s"
+msgstr "Θέμα από  %1$s Επιμέλεια από %2$s"
+
+#. translators: %s: comment author link
+#: inc/extras.php:267
+#, php-format
+msgid "<cite class=\"fn\">%s</cite> <span class=\"says\">says:</span>"
+msgstr "<cite class=\"fn\">%s</cite> <span class=\"says\">says:</span>"
+
+#. translators: 1: date, 2: time
+#: inc/extras.php:279
+#, php-format
+msgid "%1$s at %2$s"
+msgstr "%1$s στο %2$s"
+
+#. translators: 1: date, 2: time
+#: inc/extras.php:279 template-parts/content-grid.php:16
+#: template-parts/content-page.php:31
+msgid "Edit"
+msgstr "Επεξεργασία"
+
+#: inc/extras.php:285
+msgid "Your comment is awaiting moderation."
+msgstr "Το σχόλιο πρέπει να εγκριθεί από διαχειριστή."
+
+#: inc/metaboxes.php:15
+msgid ""
+"Select layout for this specific Page only ( Note: This setting only reflects "
+"if page Template is set as Default Template and Blog Type Templates.)"
+msgstr ""
+"Επιλογή διάταξης για αυτή τη συγκεκριμένη σελίδα μόνο (Σημείωση: Η ρύθμιση "
+"αυτή αντανακλά μόνο εάν το πρότυπο σελίδας έχει οριστεί ως προεπιλογή "
+"προτύπου και Πρότυπα Τύπου Blog.)"
+
+#: inc/metaboxes.php:20
+msgid "Select layout for this specific Post only"
+msgstr "Επιλογή διάταξης για το συγκεκριμένο Μήνυμα μόνο"
+
+#: inc/metaboxes.php:27
+msgid "Select layout for this specific Product only"
+msgstr "Επιλογή διάταξης για το συγκεκριμένο Προιόν μόνο"
+
+#: inc/metaboxes.php:56
+msgid "Default"
+msgstr "Προεπιλεγμένο"
+
+#: inc/socialnav.php:13
+#, fuzzy
+msgctxt "nav menu location"
+msgid "Social Menu"
+msgstr "Κύριο Μενού"
+
+#: inc/template-tags.php:23
+msgid "Posts navigation"
+msgstr "Πλοήγηση Μηνυμάτων"
+
+#: inc/template-tags.php:27
+msgid "Older posts"
+msgstr "Παλαιότερα μηνύματα"
+
+#: inc/template-tags.php:31
+msgid "Newer posts"
+msgstr "Καινούργια μηνύματα"
+
+#: inc/template-tags.php:56
+msgid "Post navigation"
+msgstr "Πλοήγηση μηνύματος"
+
+#: inc/template-tags.php:59
+#, fuzzy
+msgctxt "Previous post link"
+msgid "<i class=\"fa fa-chevron-left\"></i> %title"
+msgstr "<i class=\"fa fa-chevron-left\"></i> Προηγούμενο"
+
+#: inc/template-tags.php:60
+#, fuzzy
+msgctxt "Next post link"
+msgid "%title <i class=\"fa fa-chevron-right\"></i>"
+msgstr "Επόμενο <i class=\"fa fa-chevron-right\"></i>"
+
+#: inc/template-tags.php:86
+msgid "Posted on"
+msgstr "Δημοσιεύτηκε στις"
+
+#: inc/template-tags.php:86
+msgid "by"
+msgstr ""
+
+#: inc/welcome-screen/class-activello-welcome.php:82
+#: inc/welcome-screen/class-activello-welcome.php:197
+#: inc/welcome-screen/class-activello-welcome.php:241
+msgid "You are not allowed to do that."
+msgstr ""
+
+#: inc/welcome-screen/class-activello-welcome.php:91
+msgid "No page titled \"Homepage\" was found."
+msgstr ""
+
+#. translators: 1: opening link tag to the welcome page, 2: closing link tag
+#: inc/welcome-screen/class-activello-welcome.php:155
+#, php-format
+msgid ""
+"Welcome! Thank you for choosing Activello! To fully take advantage of the "
+"best our theme can offer please make sure you visit our %1$swelcome page%2$s."
+msgstr ""
+
+#: inc/welcome-screen/class-activello-welcome.php:158
+msgid "Get started with Activello"
+msgstr ""
+
+#: inc/welcome-screen/class-activello-welcome.php:182
+#: inc/welcome-screen/sections/actions-required.php:160
+msgid "Hooray! There are no required actions for you right now."
+msgstr ""
+
+#: inc/welcome-screen/class-activello-welcome.php:416
+msgid "You are not allowed to access this page."
+msgstr ""
+
+#: inc/welcome-screen/class-activello-welcome.php:430
+msgid "Welcome to Activello! - Version "
+msgstr ""
+
+#: inc/welcome-screen/class-activello-welcome.php:433
+msgid ""
+"Activello is now installed and ready to use! Get ready to build something "
+"beautiful. We hope you enjoy it! We want to make sure you have the best "
+"experience using Activello and that is why we gathered here all the "
+"necessary information for you. We hope you will enjoy using Activello, as "
+"much as we enjoy creating great products."
+msgstr ""
+
+#: inc/welcome-screen/class-activello-welcome.php:440
+msgid "Getting Started"
+msgstr ""
+
+#: inc/welcome-screen/class-activello-welcome.php:442
+msgid "Recommended Plugins"
+msgstr ""
+
+#: inc/welcome-screen/class-activello-welcome.php:444
+msgid "Support"
+msgstr ""
+
+#: inc/welcome-screen/sections/actions-required.php:66
+#: inc/welcome-screen/sections/actions-required.php:129
+msgid "Install"
+msgstr ""
+
+#: inc/welcome-screen/sections/actions-required.php:74
+#: inc/welcome-screen/sections/actions-required.php:137
+#: inc/welcome-screen/sections/recommended-plugins.php:57
+msgid "Deactivate"
+msgstr ""
+
+#: inc/welcome-screen/sections/actions-required.php:101
+msgid ""
+"Hooray! There are no required actions for you right now. But you can make "
+"your theme more powerful with next actions: "
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:13
+msgid "Step 1 - Implement recommended actions"
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:14
+msgid ""
+"We've compiled a list of steps for you, to take make sure the experience "
+"you'll have using one of our products is very easy to follow."
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:17
+msgid "No recommended actions left to perform"
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:20
+msgid "Check recommended actions"
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:26
+msgid "Step 2 - Check our documentation"
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:27
+msgid ""
+"Even if you're a long-time WordPress user, we still believe you should give "
+"our documentation a very quick Read."
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:30
+msgid "Full documentation"
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:35
+msgid "Step 3 - Customize everything"
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:36
+msgid ""
+"Using the WordPress Customizer you can easily customize every aspect of the "
+"theme."
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:38
+msgid "Go to Customizer"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:23
+msgid "Recommended plugins list"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:49
+msgid "Install Now"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:87
+msgid "Active"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:96
+msgid "More Details"
+msgstr ""
+
+#. translators: %s: plugin author name
+#: inc/welcome-screen/sections/recommended-plugins.php:106
+#, php-format
+msgid "By %s"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:113
+msgid "Version:"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:118
+msgid "Installed and active"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:120
+msgid "Installed, not active"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:122
+msgid "Not installed"
+msgstr ""
+
+#: inc/welcome-screen/sections/support.php:5
+#: inc/welcome-screen/sections/support.php:10
+msgid "Contact Support"
+msgstr ""
+
+#: inc/welcome-screen/sections/support.php:7
+msgid ""
+"We offer excellent support through our advanced ticketing system. Make sure "
+"to register your purchase before contacting support!"
+msgstr ""
+
+#: inc/welcome-screen/sections/support.php:15
+msgid "Documentation"
+msgstr ""
+
+#: inc/welcome-screen/sections/support.php:17
+msgid ""
+"This is the place to go to reference different aspects of the theme. Our "
+"online documentation is an incredible resource for learning the ins and outs "
+"of using Activello."
+msgstr ""
+
+#: inc/welcome-screen/sections/support.php:20
+msgid "See our full documentation"
+msgstr ""
+
+#: inc/widgets/class-activello-categories.php:9
+msgid "Activello widget to display categories"
+msgstr "Activello widget για να εμφανίσετε τις κατηγορίες"
+
+#: inc/widgets/class-activello-categories.php:11
+msgid "Activello Categories"
+msgstr "Activello Κατηγορίες"
+
+#: inc/widgets/class-activello-categories.php:15
+#: inc/widgets/class-activello-categories.php:70
+msgid "Categories"
+msgstr "Κατηγορίες"
+
+#: inc/widgets/class-activello-categories.php:80
+#: inc/widgets/class-activello-social-widget.php:52
+msgid "Title "
+msgstr "Τίτλος"
+
+#: inc/widgets/class-activello-categories.php:88
+msgid "Limit Categories "
+msgstr "Όριο Κατηγοριών"
+
+#: inc/widgets/class-activello-categories.php:101
+msgid "Enable Posts Count"
+msgstr "Ενεργοποίηση μέτρησης μηνυμάτων"
+
+#: inc/widgets/class-activello-recent-posts.php:9
+msgid "Activello recent posts widget with thumbnails"
+msgstr "Activello widget νεότερων μηνυμάτων με εικόνες"
+
+#: inc/widgets/class-activello-recent-posts.php:11
+msgid "Activello Recent Posts Widget"
+msgstr "Activello widget Νεότερων Μηνυμάτων "
+
+#: inc/widgets/class-activello-recent-posts.php:100
+msgid "Title"
+msgstr "Τίτλος"
+
+#: inc/widgets/class-activello-recent-posts.php:108
+msgid "Limit Posts Number"
+msgstr "Όριο Αριθμού Μηνυμάτων"
+
+#: inc/widgets/class-activello-social-widget.php:9
+msgid "Activello theme widget to display social media icons"
+msgstr ""
+"Activello theme widget που εμφανίζει εικονίδια από μέσα κοινωνικής δικτύωσης"
+
+#: inc/widgets/class-activello-social-widget.php:11
+msgid "Activello Social Widget"
+msgstr "Activello Social Widget"
+
+#: inc/widgets/class-activello-social-widget.php:15
+#: inc/widgets/class-activello-social-widget.php:48
+msgid "Follow us"
+msgstr "Ακολουθήστε μας"
+
+#. Template Name of the theme
+msgid "Full-width(no sidebar)"
+msgstr ""
+
+#. translators: %s: search query
+#: search.php:18
+#, php-format
+msgid "Search Results for: %s"
+msgstr "Αποτελέσματα Αναζήτησης για: %s"
+
+#: searchform.php:11
+msgid "Search for:"
+msgstr "Αναζήτηση για:"
+
+#: searchform.php:12
+msgctxt "placeholder"
+msgid "Search&hellip;"
+msgstr "Αναζήτηση &hellip;"
+
+#: searchform.php:12
+msgctxt "label"
+msgid "Search for:"
+msgstr "Αναζήτηση για:"
+
+#: searchform.php:14
+msgid "Search"
+msgstr "Αναζήτηση"
+
+#: sidebar.php:40
+msgid "Meta"
+msgstr "Μετα"
+
+#: template-parts/content-none.php:13
+msgid "Nothing Found"
+msgstr "Δεν βρέθηκε κάτι"
+
+#. translators: %1$s: URL of the new-post screen
+#: template-parts/content-none.php:26
+#, php-format
+msgid ""
+"Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+"Έτοιμος να δημοσιεύσετε το πρώτο σας μήνυμα; <a href=\"%1$s\"> Ξεκινήστε εδώ "
+"</a>."
+
+#: template-parts/content-none.php:32
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+"Λυπούμαστε, αλλά τίποτα δεν ταιριάζει στους όρους αναζήτησης. Παρακαλώ "
+"δοκιμάστε ξανά με διαφορετικές λέξεις-κλειδιά."
+
+#: template-parts/content-none.php:37
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr ""
+"Φαίνεται ότι δεν μπορούμε να βρούμε αυτό που ψάχνετε. Ίσως η αναζήτηση "
+"μπορεί να βοηθήσει."
+
+#. translators: %s: Name of current post
+#: template-parts/content-single.php:21 template-parts/content.php:41
+#, php-format
+msgid "Edit %s"
+msgstr "Επεξεργασία %s"
+
+#: template-parts/content-single.php:60 template-parts/content.php:97
+msgid "No comments yet"
+msgstr ""
+
+#: template-parts/content-single.php:60
+msgid "Comment (1)"
+msgstr "Σχόλιο (1)"
+
+#: template-parts/content-single.php:60
+msgid "Comments (%)"
+msgstr "Σχόλια (%)"
+
+#: template-parts/content.php:97
+msgid "1 Comment"
+msgstr "1 Σχόλιο"
+
+#: template-parts/content.php:97
+msgid "% Comments"
+msgstr " % Σχόλια"
+
+#, php-format
+#~ msgctxt "comments title"
+#~ msgid "1 Comment"
+#~ msgid_plural "%1$s Comment"
+#~ msgstr[0] "1 Σχόλιο"
+#~ msgstr[1] "%1$s Σχόλια"
+
+#~ msgid "Logo"
+#~ msgstr "Λογότυπο"
+
+#~ msgid "Add a menu"
+#~ msgstr "Προσθήκη μενού"
+
+#~ msgid "recent Posts"
+#~ msgstr "νεότερα Μηνύματα"
+
+#~ msgid "Leave a comment"
+#~ msgstr "Αφήστε ένα σχόλιο"
+
+#~ msgid "Slider Option"
+#~ msgstr "Επιλογές Πλευρικής Μπάρας"
+
+#~ msgid "Custom CSS"
+#~ msgstr "Προσαρμοσμένο CSS"
+
+#~ msgid "Additional CSS"
+#~ msgstr "Πρόσθετο CSS"
+
+#~ msgid ""
+#~ "<p>This post is password protected. To view it please enter your password "
+#~ "below:</p>"
+#~ msgstr ""
+#~ "<p>\n"
+#~ "Αυτό το μήνυμα  είναι προστατευμένο με κωδικό πρόσβασης. Για να το δείτε "
+#~ "παρακαλώ εισάγετε τον κωδικό παρακάτω:</p>"

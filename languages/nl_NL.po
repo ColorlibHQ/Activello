@@ -1,0 +1,1309 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Activello Theme\n"
+"Report-Msgid-Bugs-To: https://colorlib.com/\n"
+"POT-Creation-Date: 2026-08-10T12:17:12+00:00\n"
+"PO-Revision-Date: 2017-02-19 17:45+0100\n"
+"Last-Translator: Carsten <carsten@presis.nl>\n"
+"Language-Team: colorlib <info@colorlib.com>\n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 1.8.7.1\n"
+"X-Poedit-Basepath: .\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Poedit-KeywordsList: "
+"_e;__;esc_attr__;esc_html__;esc_html_e;esc_attr_x:1,2c;_nx:4c,1,2;_n:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPath-1: ..\n"
+
+#. Theme Name of the theme
+#: style.css
+#, fuzzy
+msgid "Activello"
+msgstr "Activello opties"
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://colorlib.com/wp/themes/activello/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid ""
+"Activello is a creative and modern WordPress blog theme. It's perfect for "
+"personal blogs, magazines, newspapers, and other editorial projects. The "
+"theme is fully responsive and Retina ready. It has a clean and modern design "
+"with a focus on typography and usability."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Colorlib"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://colorlib.com"
+msgstr ""
+
+#: 404.php:15
+msgid "Oops! That page can&rsquo;t be found."
+msgstr "Oeps! Deze pagina kon niet gevonden worden."
+
+#: 404.php:19
+msgid ""
+"It looks like nothing was found at this location. Maybe try one of the links "
+"below or a search?"
+msgstr ""
+"Het lijkt er dat er niks is gevonden. Probeer één van onderstaande links of "
+"de zoekfunctie."
+
+#: 404.php:25 inc/widgets/class-activello-recent-posts.php:15
+#: inc/widgets/class-activello-recent-posts.php:92
+msgid "Recent Posts"
+msgstr "Recente berichten"
+
+#: 404.php:31
+msgid "Most Used Categories"
+msgstr "Meest gebruikte categorieên"
+
+#. translators: %1$s: smiley
+#: 404.php:52
+#, php-format
+msgid "Try looking in the monthly archives. %1$s"
+msgstr "Probeer eens te kijken in de maandelijkse archieven. %1$s"
+
+#: 404.php:53 archive.php:70 sidebar.php:29
+msgid "Archives"
+msgstr "Archieven"
+
+#: 404.php:58
+msgid "Tags"
+msgstr "Labels"
+
+#. translators: %s: author name
+#: archive.php:28
+#, php-format
+msgid "Author: %s"
+msgstr "Auteur: %s"
+
+#. translators: %s: day
+#: archive.php:32
+#, php-format
+msgid "Day: %s"
+msgstr "Dag: %s"
+
+#. translators: %s: month
+#: archive.php:36
+#, php-format
+msgid "Month: %s"
+msgstr "Maand: %s"
+
+#. translators: %s: month
+#: archive.php:36
+msgctxt "monthly archives date format"
+msgid "F Y"
+msgstr ""
+
+#. translators: %s: year
+#: archive.php:40
+#, php-format
+msgid "Year: %s"
+msgstr "Jaar: %s"
+
+#. translators: %s: year
+#: archive.php:40
+msgctxt "yearly archives date format"
+msgid "Y"
+msgstr ""
+
+#: archive.php:43
+msgid "Asides"
+msgstr "Asides"
+
+#: archive.php:46
+msgid "Galleries"
+msgstr "Gallerijen"
+
+#: archive.php:49
+msgid "Images"
+msgstr "Afbeeldingen"
+
+#: archive.php:52
+msgid "Videos"
+msgstr "Videos"
+
+#: archive.php:55
+msgid "Quotes"
+msgstr "Quotes"
+
+#: archive.php:58
+msgid "Links"
+msgstr "Links"
+
+#: archive.php:61
+msgid "Statuses"
+msgstr "Status"
+
+#: archive.php:64
+msgid "Audios"
+msgstr "Audio"
+
+#: archive.php:67
+msgid "Chats"
+msgstr "Chats"
+
+#. translators: %s: post title
+#: comments.php:31
+#, fuzzy, php-format
+msgctxt "comments title"
+msgid "One Reply to &ldquo;%s&rdquo;"
+msgstr "Een gedachte over &ldquo;%2$s&rdquo;"
+
+#. translators: 1: number of comments, 2: post title
+#: comments.php:35
+#, fuzzy, php-format
+msgctxt "comments title"
+msgid "%1$s Reply to &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s Replies to &ldquo;%2$s&rdquo;"
+msgstr[0] "Een gedachte over &ldquo;%2$s&rdquo;"
+msgstr[1] "%1$s gedachten over &ldquo;%2$s&rdquo;"
+
+#: comments.php:51 comments.php:70
+msgid "Comment navigation"
+msgstr "Reactie navigatie"
+
+#: comments.php:52 comments.php:71
+msgid "&larr; Older Comments"
+msgstr "&larr; Oudere Reacties"
+
+#: comments.php:53 comments.php:72
+msgid "Newer Comments &rarr;"
+msgstr "Nieuwere Reacties &rarr;"
+
+#: comments.php:82
+msgid "Comments are closed."
+msgstr "Reacties zijn gesloten."
+
+#: comments.php:93
+msgid "Name"
+msgstr "Naam"
+
+#: comments.php:97
+msgid "Email"
+msgstr "E-mail"
+
+#: comments.php:101
+msgid "Website"
+msgstr "Website"
+
+#: comments.php:110
+msgid "Post Reply"
+msgstr "Plaats reactie"
+
+#: comments.php:112
+#, fuzzy
+msgctxt "comment form placeholder"
+msgid "Comment"
+msgstr "1 Reactie"
+
+#: functions.php:86
+msgid "Primary Menu"
+msgstr "Hoofdmenu"
+
+#: functions.php:164
+msgid "Sidebar"
+msgstr "Sidebar"
+
+#: functions.php:315
+msgid "Left Sidebar"
+msgstr "Sidebar Links"
+
+#: functions.php:316
+msgid "Right Sidebar"
+msgstr "Sidebar Rechts"
+
+#: functions.php:317
+msgid "No Sidebar"
+msgstr "Geen Sidebar"
+
+#: functions.php:318
+msgid "Full Width"
+msgstr "Volledige breedte"
+
+#: functions.php:321
+msgid "Logo Only"
+msgstr "Alleen logo"
+
+#: functions.php:322
+msgid "Logo + Tagline"
+msgstr "Logo + ondertitel"
+
+#: functions.php:323
+msgid "Title Only"
+msgstr "Alleen titel"
+
+#: functions.php:324
+msgid "Title + Tagline"
+msgstr "Titel en ondertitel"
+
+#: functions.php:387
+#, fuzzy
+msgctxt "search placeholder"
+msgid "Search"
+msgstr "Zoeken"
+
+#: functions.php:387 searchform.php:14
+msgctxt "submit button"
+msgid "Search"
+msgstr "Zoeken"
+
+#: header.php:33
+msgid "Toggle navigation"
+msgstr "Toon navigatie"
+
+#: image.php:22
+msgid "<i class=\"fa fa-chevron-left\"></i> Previous"
+msgstr "<i class=\"fa fa-chevron-left\"></i> Vorige"
+
+#: image.php:23
+msgid "Next <i class=\"fa fa-chevron-right\"></i>"
+msgstr "Volgende <i class=\"fa fa-chevron-right\"></i>"
+
+#: image.php:80 template-parts/content-grid.php:41
+#: template-parts/content-page.php:26 template-parts/content-single.php:48
+#: template-parts/content.php:80
+msgid "Pages:"
+msgstr "Pagina&rsquo;s"
+
+#: inc/class-activello-nux-admin.php:62
+msgid "Thanks for installing Activello, you rock!"
+msgstr ""
+
+#: inc/class-activello-nux-admin.php:63
+msgid ""
+"Activello now support full width posts on homepage. If you have done this "
+"using custom CSS please go to Customizer -> Activello Options -> Layout "
+"Options -> Blog Posts Layout Options in order to have full width images."
+msgstr ""
+
+#: inc/class-activello-nux-admin.php:64
+msgid ""
+"Also in order to increase our theme speed we changed the images' sizes. In "
+"order to take advantage of this improvement you'll need to use Force "
+"Regenerate Thumbnails to regenerate all your image sizes."
+msgstr ""
+
+#: inc/class-activello-nux-admin.php:65
+msgid "Regenerate Thumbnails Now"
+msgstr ""
+
+#: inc/class-activello-nux-admin.php:65
+msgid "Activate Force Regenerate Thumbnails"
+msgstr ""
+
+#: inc/class-activello-nux-admin.php:65
+msgid "Install Force Regenerate Thumbnails"
+msgstr ""
+
+#: inc/class-activello-nux-admin.php:91
+msgid "Settings"
+msgstr ""
+
+#: inc/class-activello-nux-admin.php:102
+#: inc/welcome-screen/sections/actions-required.php:70
+#: inc/welcome-screen/sections/actions-required.php:133
+#: inc/welcome-screen/sections/recommended-plugins.php:53
+msgid "Activate"
+msgstr ""
+
+#: inc/class-activello-nux-admin.php:117
+msgid "Install now"
+msgstr ""
+
+#: inc/customizer.php:30
+msgid "Show"
+msgstr "Toon"
+
+#: inc/customizer.php:38
+msgid "Activello Options"
+msgstr "Activello opties"
+
+#: inc/customizer.php:39
+msgid "Panel to update activello theme options"
+msgstr "Paneel om Activello thema opties aan te passen"
+
+#: inc/customizer.php:45
+msgid "Content Options"
+msgstr "Inhoud opties"
+
+#: inc/customizer.php:59
+msgid "Show post excerpts?"
+msgstr "Toon bericht samenvatting?"
+
+#: inc/customizer.php:73
+msgid "Show only one category in archives?"
+msgstr ""
+
+#: inc/customizer.php:85
+msgid "Display Comments on Static Pages?"
+msgstr "Toon reacties op statische pagina?"
+
+#: inc/customizer.php:91
+msgid "Slider Options"
+msgstr ""
+
+#: inc/customizer.php:104
+msgid "Choose a category"
+msgstr ""
+
+#: inc/customizer.php:117
+#, fuzzy
+msgid "Limit posts"
+msgstr "Limiteer Berichten Aantal"
+
+#: inc/customizer.php:129
+msgid "Show Slider"
+msgstr ""
+
+#: inc/customizer.php:135
+msgid "Layout options"
+msgstr "Lay-out opties"
+
+#: inc/customizer.php:146
+msgid "Website Layout Options"
+msgstr "Website Layout Opties"
+
+#: inc/customizer.php:149
+msgid "Choose between different layout options to be used as default"
+msgstr "Kies tussen verschillende lay-out opties om als standaard te gebruiken"
+
+#: inc/customizer.php:158
+#, fuzzy
+msgid "Blog Posts Layout Options"
+msgstr "Website Layout Opties"
+
+#: inc/customizer.php:161
+msgid "Choose how you want your posts to look on the Blog Page"
+msgstr ""
+
+#: inc/customizer.php:163
+msgid "Two full width posts then half width posts"
+msgstr ""
+
+#: inc/customizer.php:164
+#, fuzzy
+msgid "Full width posts"
+msgstr "Volledige breedte"
+
+#: inc/customizer.php:173
+msgid "Accent Color"
+msgstr "Accentkleur"
+
+#: inc/customizer.php:174 inc/customizer.php:184 inc/customizer.php:194
+msgid "Default used if no color is selected"
+msgstr "Standaard gebruikt indien geen kleur gekozen"
+
+#: inc/customizer.php:183
+msgid "Social icon color"
+msgstr "Social icoon kleur"
+
+#: inc/customizer.php:193
+msgid "Social Icon:hover Color"
+msgstr "Social Icon:hover kleur"
+
+#: inc/customizer.php:200
+msgid "Footer"
+msgstr "Footer"
+
+#: inc/customizer.php:212
+#, fuzzy
+msgid "Copyright Text"
+msgstr "Copyright tekst in de footer"
+
+#: inc/customizer.php:218
+msgid "Other"
+msgstr "Overige"
+
+#: inc/extras.php:59
+msgid "Untitled"
+msgstr "Zonder titel"
+
+#: inc/extras.php:76
+msgid ""
+"This post is password protected. To view it please enter your password below:"
+msgstr ""
+
+#: inc/extras.php:77
+msgid "Password:"
+msgstr "Wachtwoord:"
+
+#: inc/extras.php:80
+msgid "Submit"
+msgstr "Toevoegen"
+
+#: inc/extras.php:159 template-parts/content-grid.php:32
+#: template-parts/content.php:65 template-parts/content.php:91
+msgid "Read More"
+msgstr "Lees meer"
+
+#. translators: 1: link to Colorlib, 2: link to WordPress
+#: inc/extras.php:178
+#, php-format
+msgid "Theme by %1$s Powered by %2$s"
+msgstr "Thema van %1$s, draait op %2$s"
+
+#. translators: %s: comment author link
+#: inc/extras.php:267
+#, php-format
+msgid "<cite class=\"fn\">%s</cite> <span class=\"says\">says:</span>"
+msgstr "<cite class=\"fn\">%s</cite> <span class=\"says\">zegt:</span>"
+
+#. translators: 1: date, 2: time
+#: inc/extras.php:279
+#, php-format
+msgid "%1$s at %2$s"
+msgstr "%1$s op %2$s"
+
+#. translators: 1: date, 2: time
+#: inc/extras.php:279 template-parts/content-grid.php:16
+#: template-parts/content-page.php:31
+msgid "Edit"
+msgstr "Wijzigen"
+
+#: inc/extras.php:285
+msgid "Your comment is awaiting moderation."
+msgstr "Jouw reactie staat in de wachtrij voor controlle"
+
+#: inc/metaboxes.php:15
+msgid ""
+"Select layout for this specific Page only ( Note: This setting only reflects "
+"if page Template is set as Default Template and Blog Type Templates.)"
+msgstr ""
+"Selecteer deze layout alleen voor deze pagina (Opmerking: deze instelling "
+"wordt allen gebruikt als het Sjabloon is ingesteld op standaard sjabloon en "
+"Blog Type Templates.)"
+
+#: inc/metaboxes.php:20
+msgid "Select layout for this specific Post only"
+msgstr "Selecteer deze layout alleen voor dit bericht"
+
+#: inc/metaboxes.php:27
+msgid "Select layout for this specific Product only"
+msgstr "Selecteer deze layout alleen voor dit product"
+
+#: inc/metaboxes.php:56
+msgid "Default"
+msgstr "Standaard"
+
+#: inc/socialnav.php:13
+#, fuzzy
+msgctxt "nav menu location"
+msgid "Social Menu"
+msgstr "Social"
+
+#: inc/template-tags.php:23
+msgid "Posts navigation"
+msgstr "Berichten navigatie"
+
+#: inc/template-tags.php:27
+msgid "Older posts"
+msgstr "Oudere berichten"
+
+#: inc/template-tags.php:31
+msgid "Newer posts"
+msgstr "Nieuwere berichten"
+
+#: inc/template-tags.php:56
+msgid "Post navigation"
+msgstr "Bericht navigatie"
+
+#: inc/template-tags.php:59
+#, fuzzy
+msgctxt "Previous post link"
+msgid "<i class=\"fa fa-chevron-left\"></i> %title"
+msgstr "<i class=\"fa fa-chevron-left\"></i> Vorige"
+
+#: inc/template-tags.php:60
+#, fuzzy
+msgctxt "Next post link"
+msgid "%title <i class=\"fa fa-chevron-right\"></i>"
+msgstr "Volgende <i class=\"fa fa-chevron-right\"></i>"
+
+#: inc/template-tags.php:86
+msgid "Posted on"
+msgstr "Geplaatst op"
+
+#: inc/template-tags.php:86
+msgid "by"
+msgstr ""
+
+#: inc/welcome-screen/class-activello-welcome.php:82
+#: inc/welcome-screen/class-activello-welcome.php:197
+#: inc/welcome-screen/class-activello-welcome.php:241
+msgid "You are not allowed to do that."
+msgstr ""
+
+#: inc/welcome-screen/class-activello-welcome.php:91
+msgid "No page titled \"Homepage\" was found."
+msgstr ""
+
+#. translators: 1: opening link tag to the welcome page, 2: closing link tag
+#: inc/welcome-screen/class-activello-welcome.php:155
+#, php-format
+msgid ""
+"Welcome! Thank you for choosing Activello! To fully take advantage of the "
+"best our theme can offer please make sure you visit our %1$swelcome page%2$s."
+msgstr ""
+
+#: inc/welcome-screen/class-activello-welcome.php:158
+msgid "Get started with Activello"
+msgstr ""
+
+#: inc/welcome-screen/class-activello-welcome.php:182
+#: inc/welcome-screen/sections/actions-required.php:160
+msgid "Hooray! There are no required actions for you right now."
+msgstr ""
+
+#: inc/welcome-screen/class-activello-welcome.php:416
+msgid "You are not allowed to access this page."
+msgstr ""
+
+#: inc/welcome-screen/class-activello-welcome.php:430
+msgid "Welcome to Activello! - Version "
+msgstr ""
+
+#: inc/welcome-screen/class-activello-welcome.php:433
+msgid ""
+"Activello is now installed and ready to use! Get ready to build something "
+"beautiful. We hope you enjoy it! We want to make sure you have the best "
+"experience using Activello and that is why we gathered here all the "
+"necessary information for you. We hope you will enjoy using Activello, as "
+"much as we enjoy creating great products."
+msgstr ""
+
+#: inc/welcome-screen/class-activello-welcome.php:440
+msgid "Getting Started"
+msgstr ""
+
+#: inc/welcome-screen/class-activello-welcome.php:442
+msgid "Recommended Plugins"
+msgstr ""
+
+#: inc/welcome-screen/class-activello-welcome.php:444
+msgid "Support"
+msgstr ""
+
+#: inc/welcome-screen/sections/actions-required.php:66
+#: inc/welcome-screen/sections/actions-required.php:129
+msgid "Install"
+msgstr ""
+
+#: inc/welcome-screen/sections/actions-required.php:74
+#: inc/welcome-screen/sections/actions-required.php:137
+#: inc/welcome-screen/sections/recommended-plugins.php:57
+msgid "Deactivate"
+msgstr ""
+
+#: inc/welcome-screen/sections/actions-required.php:101
+msgid ""
+"Hooray! There are no required actions for you right now. But you can make "
+"your theme more powerful with next actions: "
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:13
+msgid "Step 1 - Implement recommended actions"
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:14
+msgid ""
+"We've compiled a list of steps for you, to take make sure the experience "
+"you'll have using one of our products is very easy to follow."
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:17
+msgid "No recommended actions left to perform"
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:20
+msgid "Check recommended actions"
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:26
+msgid "Step 2 - Check our documentation"
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:27
+msgid ""
+"Even if you're a long-time WordPress user, we still believe you should give "
+"our documentation a very quick Read."
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:30
+msgid "Full documentation"
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:35
+msgid "Step 3 - Customize everything"
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:36
+msgid ""
+"Using the WordPress Customizer you can easily customize every aspect of the "
+"theme."
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:38
+msgid "Go to Customizer"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:23
+msgid "Recommended plugins list"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:49
+msgid "Install Now"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:87
+msgid "Active"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:96
+msgid "More Details"
+msgstr ""
+
+#. translators: %s: plugin author name
+#: inc/welcome-screen/sections/recommended-plugins.php:106
+#, php-format
+msgid "By %s"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:113
+msgid "Version:"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:118
+msgid "Installed and active"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:120
+msgid "Installed, not active"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:122
+msgid "Not installed"
+msgstr ""
+
+#: inc/welcome-screen/sections/support.php:5
+#: inc/welcome-screen/sections/support.php:10
+msgid "Contact Support"
+msgstr ""
+
+#: inc/welcome-screen/sections/support.php:7
+msgid ""
+"We offer excellent support through our advanced ticketing system. Make sure "
+"to register your purchase before contacting support!"
+msgstr ""
+
+#: inc/welcome-screen/sections/support.php:15
+msgid "Documentation"
+msgstr ""
+
+#: inc/welcome-screen/sections/support.php:17
+msgid ""
+"This is the place to go to reference different aspects of the theme. Our "
+"online documentation is an incredible resource for learning the ins and outs "
+"of using Activello."
+msgstr ""
+
+#: inc/welcome-screen/sections/support.php:20
+msgid "See our full documentation"
+msgstr ""
+
+#: inc/widgets/class-activello-categories.php:9
+msgid "Activello widget to display categories"
+msgstr "Activello widget om categorieën te tonen"
+
+#: inc/widgets/class-activello-categories.php:11
+msgid "Activello Categories"
+msgstr "Activello Categorieën"
+
+#: inc/widgets/class-activello-categories.php:15
+#: inc/widgets/class-activello-categories.php:70
+msgid "Categories"
+msgstr "Categoriën"
+
+#: inc/widgets/class-activello-categories.php:80
+#: inc/widgets/class-activello-social-widget.php:52
+msgid "Title "
+msgstr "Titel"
+
+#: inc/widgets/class-activello-categories.php:88
+msgid "Limit Categories "
+msgstr "Limiteer Categoriën"
+
+#: inc/widgets/class-activello-categories.php:101
+msgid "Enable Posts Count"
+msgstr "Schakel Berichten teller in"
+
+#: inc/widgets/class-activello-recent-posts.php:9
+msgid "Activello recent posts widget with thumbnails"
+msgstr "Activello recente berichten widget met thumbnails"
+
+#: inc/widgets/class-activello-recent-posts.php:11
+msgid "Activello Recent Posts Widget"
+msgstr "Activello Recente Berichten Widget"
+
+#: inc/widgets/class-activello-recent-posts.php:100
+msgid "Title"
+msgstr "Titel"
+
+#: inc/widgets/class-activello-recent-posts.php:108
+msgid "Limit Posts Number"
+msgstr "Limiteer Berichten Aantal"
+
+#: inc/widgets/class-activello-social-widget.php:9
+msgid "Activello theme widget to display social media icons"
+msgstr "Activello thema widget om social media icons te tonen"
+
+#: inc/widgets/class-activello-social-widget.php:11
+msgid "Activello Social Widget"
+msgstr "Activello Social Widget"
+
+#: inc/widgets/class-activello-social-widget.php:15
+#: inc/widgets/class-activello-social-widget.php:48
+msgid "Follow us"
+msgstr "Volg Ons"
+
+#. Template Name of the theme
+msgid "Full-width(no sidebar)"
+msgstr ""
+
+#. translators: %s: search query
+#: search.php:18
+#, php-format
+msgid "Search Results for: %s"
+msgstr "Zoek resultaten voor: %s"
+
+#: searchform.php:11
+msgid "Search for:"
+msgstr "Zoek naar"
+
+#: searchform.php:12
+msgctxt "placeholder"
+msgid "Search&hellip;"
+msgstr "Search&hellip;"
+
+#: searchform.php:12
+msgctxt "label"
+msgid "Search for:"
+msgstr "Zoek naar:"
+
+#: searchform.php:14
+msgid "Search"
+msgstr "Zoeken"
+
+#: sidebar.php:40
+msgid "Meta"
+msgstr "Meta"
+
+#: template-parts/content-none.php:13
+msgid "Nothing Found"
+msgstr "Niks gevonden"
+
+#. translators: %1$s: URL of the new-post screen
+#: template-parts/content-none.php:26
+#, php-format
+msgid ""
+"Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+"Klaar om je eerste bericht te plaatsen? <a href=\"%1$s\">Begin hier</a>."
+
+#: template-parts/content-none.php:32
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+"Sorry, we hebben niks kunnen vinden met deze zoekterm. Probeer het nog eens."
+
+#: template-parts/content-none.php:37
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr ""
+"Het lijkt er op dat we niet kunnen vinden waar je naar zocht. Probeer de "
+"zoekfunctie eens."
+
+#. translators: %s: Name of current post
+#: template-parts/content-single.php:21 template-parts/content.php:41
+#, php-format
+msgid "Edit %s"
+msgstr "Bewerk %s"
+
+#: template-parts/content-single.php:60 template-parts/content.php:97
+msgid "No comments yet"
+msgstr ""
+
+#: template-parts/content-single.php:60
+msgid "Comment (1)"
+msgstr "Reactie (1)"
+
+#: template-parts/content-single.php:60
+msgid "Comments (%)"
+msgstr "Reacties (%)"
+
+#: template-parts/content.php:97
+msgid "1 Comment"
+msgstr "1 Reactie"
+
+#: template-parts/content.php:97
+msgid "% Comments"
+msgstr "% Reacties"
+
+#, php-format
+#~ msgctxt "comments title"
+#~ msgid "1 Comment"
+#~ msgid_plural "%1$s Comment"
+#~ msgstr[0] "1 reactie"
+#~ msgstr[1] "%1$s reacties"
+
+#~ msgid "Logo"
+#~ msgstr "Logo"
+
+#~ msgid "Support and Documentation"
+#~ msgstr "Support en Documentatie"
+
+#~ msgid ""
+#~ "The best way to contact us with <b>support questions</b> and <b>bug "
+#~ "reports</b> is via"
+#~ msgstr ""
+#~ "De beste manier om ons te contacteren voor <b>support vragen</b> en "
+#~ "<b>bug meldingen</b> is via"
+
+#~ msgid "Colorlib support forum"
+#~ msgstr "Colorlib support forum"
+
+#~ msgid "If you like this theme, I'd appreciate any of the following:"
+#~ msgstr "Als je dit thema leuk vind dan waardeer het volgende:"
+
+#~ msgid "Rate this Theme"
+#~ msgstr "Waardeer dit Thema"
+
+#~ msgid "Like on Facebook"
+#~ msgstr "Like ons op Facebook"
+
+#~ msgid "Follow on Twitter"
+#~ msgstr "Volg ons op Twitter"
+
+#~ msgid "Add a menu"
+#~ msgstr "Voeg een menu toe"
+
+#~ msgid "recent Posts"
+#~ msgstr "recente berichten"
+
+#~ msgid "Leave a comment"
+#~ msgstr "Reageer"
+
+#~ msgid "Slider Option"
+#~ msgstr "Slider optie"
+
+#~ msgid "Custom CSS"
+#~ msgstr "Aangepaste CSS"
+
+#~ msgid "Additional CSS"
+#~ msgstr "Extra CSS"
+
+#~ msgid ""
+#~ "<p>This post is password protected. To view it please enter your password "
+#~ "below:</p>"
+#~ msgstr ""
+#~ "<p>Dit bericht is beveiligd met een wachtwoord. Om hem te bekijken "
+#~ "gelieve je wachtwoord in te voeren:</p>"
+
+#~ msgid "Footer Links"
+#~ msgstr "Footer Links"
+
+#~ msgid ", "
+#~ msgstr ", "
+
+#~ msgid " %1$s"
+#~ msgstr " %1$s"
+
+#~ msgid "Homepage Widget 1"
+#~ msgstr "Voorpagina Widget 1"
+
+#~ msgid "Displays on the Home Page"
+#~ msgstr "Weergeven op de Voorpagina"
+
+#~ msgid "Homepage Widget 2"
+#~ msgstr "Voorpagina Widget 2"
+
+#~ msgid "Homepage Widget 3"
+#~ msgstr "Voorpagina Widget 3"
+
+#~ msgid "Footer Widget 1"
+#~ msgstr "Footer Widget 1"
+
+#~ msgid "Used for footer widget area"
+#~ msgstr "Gebruikt voor footer widget area"
+
+#~ msgid "Footer Widget 2"
+#~ msgstr "Footer Widget 2"
+
+#~ msgid "Footer Widget 3"
+#~ msgstr "Footer Widget 3"
+
+#~ msgid "Theme Options"
+#~ msgstr "Thema opties"
+
+#~ msgid "Click OK to reset. Any theme settings will be lost!"
+#~ msgstr ""
+#~ "Klik op OK om te resetten. Alle thema instellingen zullen verloren gaan!"
+
+#~ msgid "Default options restored."
+#~ msgstr "Standaard instellingen hersteld."
+
+#~ msgid "Options saved."
+#~ msgstr "Instellingen opgeslagen."
+
+#~ msgid "No file chosen"
+#~ msgstr "Geen bestand geselecteerd"
+
+#~ msgid "Upload"
+#~ msgstr "Uploaden"
+
+#~ msgid "Remove"
+#~ msgstr "Verwijderen"
+
+#~ msgid "Upgrade your version of WordPress for full media support."
+#~ msgstr "Upgrade je WordPress versie voor volledige media ondersteuning."
+
+#~ msgid "View File"
+#~ msgstr "Bekijk bestand"
+
+#~ msgid "No Repeat"
+#~ msgstr "Niet Herhalen"
+
+#~ msgid "Repeat Horizontally"
+#~ msgstr "Herhaal Horizontaal"
+
+#~ msgid "Repeat Vertically"
+#~ msgstr "Herhaal Verticaal"
+
+#~ msgid "Repeat All"
+#~ msgstr "Herhaal Alles"
+
+#~ msgid "Top Left"
+#~ msgstr "Boven Links"
+
+#~ msgid "Top Center"
+#~ msgstr "Boven Midden"
+
+#~ msgid "Top Right"
+#~ msgstr "Boven Rechts"
+
+#~ msgid "Middle Left"
+#~ msgstr "Midden Links"
+
+#~ msgid "Middle Center"
+#~ msgstr "Midden Midden"
+
+#~ msgid "Middle Right"
+#~ msgstr "Midden Rechts"
+
+#~ msgid "Bottom Left"
+#~ msgstr "Onder Links"
+
+#~ msgid "Bottom Center"
+#~ msgstr "Onder Midden"
+
+#~ msgid "Bottom Right"
+#~ msgstr "Onder Rechts"
+
+#~ msgid "Scroll Normally"
+#~ msgstr "Scroll normaal"
+
+#~ msgid "Fixed in Place"
+#~ msgstr "Vaste plaats"
+
+#~ msgid "Normal"
+#~ msgstr "Normaal"
+
+#~ msgid "Italic"
+#~ msgstr "Schuin"
+
+#~ msgid "Bold"
+#~ msgstr "Dik"
+
+#~ msgid "Bold Italic"
+#~ msgstr "Dik Schuin"
+
+#~ msgid "Page %s"
+#~ msgstr "Pagina %s"
+
+#~ msgid "Follow us on "
+#~ msgstr "Volg ons op"
+
+#~ msgid "Sparkling Documentation"
+#~ msgstr "Sparkling Documentatie"
+
+#~ msgid "<i class=\"fa fa-chevron-left\"></i> Older posts"
+#~ msgstr "<i class=\"fa fa-chevron-left\"></i> Oudere berichten"
+
+#~ msgid "Newer posts <i class=\"fa fa-chevron-right\"></i>"
+#~ msgstr "Nieuwere berichten<i class=\"fa fa-chevron-right\"></i>"
+
+#~ msgid "Sparkling Categories"
+#~ msgstr "Sparkling Categoriën"
+
+#~ msgid "Sparkling Popular Posts Widget"
+#~ msgstr "Sparkling Populaire Berichten Widget"
+
+#~ msgid "Popular Posts"
+#~ msgstr "Populaire Berichten"
+
+#~ msgid "Sparkling Social Widget"
+#~ msgstr "Sparkling Social Widget"
+
+#~ msgid "One"
+#~ msgstr "Eén"
+
+#~ msgid "Two"
+#~ msgstr "Twee"
+
+#~ msgid "Three"
+#~ msgstr "Drie"
+
+#~ msgid "Four"
+#~ msgstr "Vier"
+
+#~ msgid "Five"
+#~ msgstr "Vijf"
+
+#~ msgid "French Toast"
+#~ msgstr "Franse Toast"
+
+#~ msgid "Pancake"
+#~ msgstr "Pannenkoeken"
+
+#~ msgid "Omelette"
+#~ msgstr "Omelet"
+
+#~ msgid "Crepe"
+#~ msgstr "Crepe"
+
+#~ msgid "Waffle"
+#~ msgstr "Wafel"
+
+#~ msgid "Main"
+#~ msgstr "Algemeen"
+
+#~ msgid "Do You want to display image slider on the Home Page?"
+#~ msgstr "Wil je de afbeeldings slider op de Voorpagina weergeven?"
+
+#~ msgid "Check if you want to enable slider"
+#~ msgstr "Vink aan om te activeren"
+
+#~ msgid "Slider Category"
+#~ msgstr "Slider Categorie"
+
+#~ msgid "Select a category for the featured post slider"
+#~ msgstr "Selecteer een categorie voor de uitgelichte berichten"
+
+#~ msgid "Number of slide items"
+#~ msgstr "Aantal uitgelichte berichten"
+
+#~ msgid "Enter the number of slide items"
+#~ msgstr "Voor het aantal uitgelichte berichten in"
+
+#~ msgid "Choose between Left and Right sidebar options to be used as default"
+#~ msgstr ""
+#~ "Maak een keuze tussen een Linker of Rechter sidebar als standaard keuze"
+
+#~ msgid "Element color"
+#~ msgstr "Element kleur"
+
+#~ msgid "Element color on hover"
+#~ msgstr "Element kleur bij hover"
+
+#~ msgid "Custom Favicon"
+#~ msgstr "Aangepast Favicon"
+
+#~ msgid ""
+#~ "Upload a 32px x 32px PNG/GIF image that will represent your websites "
+#~ "favicon"
+#~ msgstr "Upload een PNG/GIF afbeelding van 32pxx32px als website icoon."
+
+#~ msgid "Action Button"
+#~ msgstr "Actie Button"
+
+#~ msgid "Call For Action Text"
+#~ msgstr "Tekst voor het actie veld"
+
+#~ msgid "Enter the text for call for action section"
+#~ msgstr "Voer de tekst in die je wilt weergeven"
+
+#~ msgid "Call For Action Button Title"
+#~ msgstr "Actie knop Titel"
+
+#~ msgid "Enter the title for Call For Action button"
+#~ msgstr "Voer de Titel in voor de actie knop"
+
+#~ msgid "CFA button link"
+#~ msgstr "Link voor de actie knop"
+
+#~ msgid "Enter the link for Call For Action button"
+#~ msgstr "Voer de link in voor de actie knop"
+
+#~ msgid "Call For Action Text Color"
+#~ msgstr "Actie veld tekst kleur"
+
+#~ msgid "Call For Action Background Color"
+#~ msgstr "Actie knop achtergrond kleur"
+
+#~ msgid "Call For Action Button Border Color"
+#~ msgstr "Actie knop rand kleur"
+
+#~ msgid "Call For Action Button Text Color"
+#~ msgstr "Actie knop kleur"
+
+#~ msgid "Typography"
+#~ msgstr "Opmaak"
+
+#~ msgid "Main Body Text"
+#~ msgstr "Hoofd tekst"
+
+#~ msgid "Used in P tags"
+#~ msgstr "Gebruik P tags"
+
+#~ msgid "Heading Color"
+#~ msgstr "Titel kleur"
+
+#~ msgid "Color for all headings (h1-h6)"
+#~ msgstr "Kleur voor alle titels (h1-h6)"
+
+#~ msgid "Link Color"
+#~ msgstr "Link kleur"
+
+#~ msgid "Link:hover Color"
+#~ msgstr "Link:hover kleur"
+
+#~ msgid "Header"
+#~ msgstr "Header"
+
+#~ msgid "Top nav background color"
+#~ msgstr "Top navigatie achtergrond kleur"
+
+#~ msgid "Top nav item color"
+#~ msgstr "Top navigatie tekst kleur"
+
+#~ msgid "Link color"
+#~ msgstr "Link kleur"
+
+#~ msgid "Top nav item hover color"
+#~ msgstr "Top naviatie tekst hover kleur"
+
+#~ msgid "Link:hover color"
+#~ msgstr "Link:hover kleur"
+
+#~ msgid "Top nav dropdown background color"
+#~ msgstr "Top navigatie dropdown achtergrond kleur"
+
+#~ msgid "Background of dropdown item hover color"
+#~ msgstr "Top navigatie dropdown tekst hover kleur"
+
+#~ msgid "Top nav dropdown item color"
+#~ msgstr "Top navigatie dropdown tekst kleur"
+
+#~ msgid "Dropdown item color"
+#~ msgstr "Dropdown tekst kleur"
+
+#, fuzzy
+#~ msgid "Top nav dropdown item hover color"
+#~ msgstr "Top naviatie tekst hover kleur"
+
+#, fuzzy
+#~ msgid "Dropdown item hover color"
+#~ msgstr "Couleur Survol Fond Menu Déroulant Haut"
+
+#, fuzzy
+#~ msgid "Top nav dropdown item background hover color"
+#~ msgstr "Couleur Survol Fond Menu Déroulant Haut"
+
+#~ msgid "Footer widget area background color"
+#~ msgstr "Footer widget achtergrond kleur"
+
+#~ msgid "Footer background color"
+#~ msgstr "Footer achtergrond kleur"
+
+#~ msgid "Footer text color"
+#~ msgstr "Footer tekst kleur"
+
+#~ msgid "Footer link color"
+#~ msgstr "Footer link kleur"
+
+#~ msgid "Footer information"
+#~ msgstr "Footer informatie"
+
+#, fuzzy
+#~ msgid "Footer Social Icons"
+#~ msgstr "Footer social icoon kleur"
+
+#, fuzzy
+#~ msgid "Show/Hide social icons in footer"
+#~ msgstr "Footer social icoon kleur"
+
+#~ msgid "Footer social icon color"
+#~ msgstr "Footer social icoon kleur"
+
+#~ msgid "Add full URL for your social network profiles"
+#~ msgstr "Voeg de volledige URL van je sociale netwerken toe"
+
+#~ msgid "Facebook"
+#~ msgstr "Facebook"
+
+#~ msgid "Twitter"
+#~ msgstr "Twitter"
+
+#~ msgid "Google+"
+#~ msgstr "Google+"
+
+#~ msgid "Youtube"
+#~ msgstr "Youtube"
+
+#~ msgid "LinkedIn"
+#~ msgstr "LinkedIn"
+
+#~ msgid "Pinterest"
+#~ msgstr "Pinterest"
+
+#~ msgid "RSS Feed"
+#~ msgstr "RSS Feed"
+
+#~ msgid "Tumblr"
+#~ msgstr "Tumblr"
+
+#~ msgid "Flickr"
+#~ msgstr "Flickr"
+
+#~ msgid "Instagram"
+#~ msgstr "Instagram"
+
+#~ msgid "Dribbble"
+#~ msgstr "Dribbble"
+
+#~ msgid "Skype"
+#~ msgstr "Skype"
+
+#~ msgid "Foursquare"
+#~ msgstr "Foursquare"
+
+#, fuzzy
+#~ msgid "GitHub"
+#~ msgstr "Github"
+
+#~ msgid "Search..."
+#~ msgstr "Zoeken..."
