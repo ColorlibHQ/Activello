@@ -453,3 +453,5 @@ if ( ! function_exists( 'activello_modern_supports' ) ) {
 	}
 	add_action( 'after_setup_theme', 'activello_modern_supports', 20 );
 }
+
+require get_parent_theme_file_path( 'inc/showcase.php' );

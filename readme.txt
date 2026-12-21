@@ -4,7 +4,7 @@ Tags: blog, e-commerce, custom-background, custom-colors, custom-logo, custom-me
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.7.0
+Stable tag: 1.7.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -84,6 +84,9 @@ Source: https://fonts.google.com/specimen/Maven+Pro
 Unless otherwise specified, all other theme files, including the screenshot and the welcome screen logo, are created by Colorlib and licensed under the GPLv2 or later.
 
 == Changelog ==
+
+= 1.7.1 =
+* Add Appearance → Share your site. Administrators can use a private code on the Colorlib form to submit, check or withdraw their site. WordPress sends nothing automatically.
 
 = 1.7.0 =
 * Requires WordPress 6.4 and PHP 7.4; tested up to WordPress 7.1 and PHP 8.5
