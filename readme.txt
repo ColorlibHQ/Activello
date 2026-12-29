@@ -2,9 +2,9 @@
 Contributors: colorlib, silkalns
 Tags: blog, e-commerce, custom-background, custom-colors, custom-logo, custom-menu, editor-style, featured-images, full-width-template, left-sidebar, right-sidebar, sticky-post, theme-options, threaded-comments, translation-ready, block-styles, wide-blocks
 Requires at least: 6.4
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.7.1
+Stable tag: 1.7.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -85,8 +85,10 @@ Unless otherwise specified, all other theme files, including the screenshot and 
 
 == Changelog ==
 
-= 1.7.1 =
-* Add Appearance → Share your site. Administrators can use a private code on the Colorlib form to submit, check or withdraw their site. WordPress sends nothing automatically.
+= 1.7.2 =
+* Keep existing logos and Additional CSS when importing legacy settings.
+* Batch featured image lookups and skip the slider and its assets when there are no usable images.
+* Keep Bootstrap menus and tooltips working with jQuery 4. Loading remote modal content now requires an explicit JavaScript option.
 
 = 1.7.0 =
 * Requires WordPress 6.4 and PHP 7.4; tested up to WordPress 7.1 and PHP 8.5

@@ -22,7 +22,7 @@ get_header(); ?>
 
 						<div class="row">
 							<div class="col-md-6 not-found-widget">
-								<?php the_widget( 'WP_Widget_Recent_Posts', 'title=' . esc_html__( 'Recent Posts', 'activello' ) ); ?>
+								<?php the_widget( 'WP_Widget_Recent_Posts', array( 'title' => esc_html__( 'Recent Posts', 'activello' ) ) ); ?>
 							</div>
 
 							<div class="col-md-6 not-found-widget">
@@ -64,7 +64,7 @@ get_header(); ?>
 							</div>
 
 							<div class="col-md-6 not-found-widget">
-								<?php the_widget( 'WP_Widget_Tag_Cloud', 'title=' . esc_html__( 'Tags', 'activello' ) ); ?>
+								<?php the_widget( 'WP_Widget_Tag_Cloud', array( 'title' => esc_html__( 'Tags', 'activello' ) ) ); ?>
 							</div>
 						</div>
 					</div><!-- .page-content -->

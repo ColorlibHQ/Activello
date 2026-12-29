@@ -151,12 +151,7 @@ if ( ! function_exists( 'activello_setup' ) ) :
 				)
 			);
 
-			// Backwards compatibility for custom Logo
-			$old_logo = get_theme_mod( 'header_logo' );
-		if ( $old_logo ) {
-				set_theme_mod( 'custom_logo', $old_logo );
-				remove_theme_mod( 'header_logo' );
-		}
+			activello_migrate_header_logo();
 
 			/*
 			* Let WordPress manage the document title.
@@ -165,16 +160,58 @@ if ( ! function_exists( 'activello_setup' ) ) :
 			* provide it for us.
 			*/
 			add_theme_support( 'title-tag' );
-
-			// Backwards compatibility
-			$custom_css = get_theme_mod( 'custom_css' );
-		if ( $custom_css ) {
-				wp_update_custom_css_post( $custom_css );
-				remove_theme_mod( 'custom_css' );
-		}
 	}
 endif; // activello_setup
 add_action( 'after_setup_theme', 'activello_setup' );
+
+/**
+ * Never replace a newer logo or discard the old attachment ID after a failed save.
+ */
+function activello_migrate_header_logo() {
+	$old_logo = get_theme_mod( 'header_logo' );
+	if ( ! is_numeric( $old_logo ) || $old_logo <= 0 || get_theme_mod( 'custom_logo' ) ) {
+		return;
+	}
+
+	if ( set_theme_mod( 'custom_logo', $old_logo ) && get_theme_mod( 'custom_logo' ) === $old_logo ) {
+		remove_theme_mod( 'header_logo' );
+	}
+}
+
+/**
+ * Keep legacy CSS before Additional CSS, as it appears in wp_head.
+ * The existing front-end fallback stays active until the save succeeds.
+ */
+function activello_migrate_custom_css() {
+	$legacy = get_theme_mod( 'custom_css' );
+	if ( ! is_string( $legacy ) || '' === trim( $legacy ) || ! current_user_can( 'edit_theme_options' ) || ! current_user_can( 'edit_css' ) ) {
+		return;
+	}
+
+	// Leave markup and preprocessor-managed styles in their original stores.
+	$css  = trim( $legacy );
+	$post = wp_get_custom_css_post();
+	if ( wp_strip_all_tags( $css ) !== $css ) {
+		return;
+	}
+	if ( $post && ( 'custom_css' !== $post->post_type || 'publish' !== $post->post_status || '' !== $post->post_content_filtered ) ) {
+		return;
+	}
+
+	$core = $post ? $post->post_content : '';
+	if ( $core !== $css && 0 !== strpos( $core, $css . "\n\n" ) ) {
+		$merged = '' === $core ? $css : $css . "\n\n" . $core;
+		$saved  = wp_update_custom_css_post( $merged );
+		if ( ! ( $saved instanceof WP_Post ) || $saved->post_content !== $merged ) {
+			return;
+		}
+	}
+
+	if ( get_theme_mod( 'custom_css' ) === $legacy ) {
+		remove_theme_mod( 'custom_css' );
+	}
+}
+add_action( 'admin_init', 'activello_migrate_custom_css' );
 
 /**
  * Register widgetized area and update sidebar with default widgets.
@@ -256,7 +293,7 @@ if ( ! function_exists( 'activello_scripts' ) ) {
 		 */
 		wp_register_script( 'activello-jquery-compat', $template_uri . '/assets/js/jquery-compat.js', array( 'jquery' ), ACTIVELLO_VERSION, true );
 
-		wp_enqueue_script( 'activello-bootstrapjs', $template_uri . '/assets/js/vendor/bootstrap.min.js', array( 'jquery', 'activello-jquery-compat' ), '3.4.1-activello.1', true );
+		wp_enqueue_script( 'activello-bootstrapjs', $template_uri . '/assets/js/vendor/bootstrap.min.js', array( 'jquery', 'activello-jquery-compat' ), '3.4.1-activello.2', true );
 
 		// Slider JS, registered here; activello_featured_slider() enqueues both
 		// handles only when it actually renders the slider.
@@ -453,5 +490,3 @@ if ( ! function_exists( 'activello_modern_supports' ) ) {
 	}
 	add_action( 'after_setup_theme', 'activello_modern_supports', 20 );
 }
-
-require get_parent_theme_file_path( 'inc/showcase.php' );

@@ -231,18 +231,12 @@ if ( ! function_exists( 'activello_featured_slider' ) ) :
 	function activello_featured_slider() {
 		if ( ( is_home() || is_front_page() ) && get_theme_mod( 'activello_featured_hide' ) ) {
 
-			wp_enqueue_style( 'activello-flexslider-css' );
-			wp_enqueue_script( 'activello-flexslider-js' );
-			wp_enqueue_script( 'activello-flexslider' );
-
-			echo '<div class="flexslider">';
-			echo '<ul class="slides">';
-
 			$slidecat    = get_theme_mod( 'activello_featured_cat' );
 			$slidelimit  = get_theme_mod( 'activello_featured_limit', -1 );
 			$slider_args = array(
 				'cat'            => $slidecat,
 				'posts_per_page' => $slidelimit,
+				'no_found_rows'  => true,
 				'meta_query'     => array(
 					array(
 						'key'     => '_thumbnail_id',
@@ -251,36 +245,57 @@ if ( ! function_exists( 'activello_featured_slider' ) ) :
 				),
 			);
 			$query       = new WP_Query( $slider_args );
-			if ( $query->have_posts() ) :
+			if ( ! $query->have_posts() ) {
+				return;
+			}
 
-				while ( $query->have_posts() ) :
-					$query->the_post();
-					if ( ( function_exists( 'has_post_thumbnail' ) ) && ( has_post_thumbnail() ) ) :
-						echo '<li>';
-						$feat_image_url = wp_get_attachment_image_src( get_post_thumbnail_id(), 'full' );
-						if ( $feat_image_url && function_exists( 'jetpack_photon_url' ) && class_exists( 'Jetpack' ) && Jetpack::is_module_active( 'photon' ) ) {
-							// Jetpack's image CDN crops to the slider size. The image
-							// had no alt text and no dimensions.
-							$photon_url = jetpack_photon_url( $feat_image_url[0], array( 'resize' => '1920,550' ) );
-							$alt        = get_post_meta( get_post_thumbnail_id(), '_wp_attachment_image_alt', true );
-							echo '<img src="' . esc_url( $photon_url ) . '" width="1920" height="550" alt="' . esc_attr( $alt ) . '">';
-						} else {
-								echo get_the_post_thumbnail( get_the_ID(), 'activello-slider' );
-						}
-								echo '<div class="flex-caption">';
-								echo get_the_category_list(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- core category list markup.
-						if ( '' !== get_the_title() ) {
-							echo '<a href="' . esc_url( get_permalink() ) . '"><h2 class="entry-title">' . esc_html( get_the_title() ) . '</h2></a>';
-						}
-								echo '<div class="read-more"><a href="' . esc_url( get_permalink() ) . '">' . esc_html__( 'Read More', 'activello' ) . '</a></div>';
-								echo '</div>';
-								echo '</li>';
-						endif;
-					endwhile;
-				wp_reset_postdata();
-			endif;
-			echo '</ul>';
-			echo ' </div>';
+			update_post_thumbnail_cache( $query );
+			$started = false;
+			$photon  = function_exists( 'jetpack_photon_url' ) && is_callable( array( 'Jetpack', 'is_module_active' ) ) && Jetpack::is_module_active( 'photon' );
+
+			while ( $query->have_posts() ) {
+				$query->the_post();
+
+				// Core may add sticky posts without a thumbnail to the query results.
+				if ( ! has_post_thumbnail() ) {
+					continue;
+				}
+
+				$feat_image_url = $photon ? wp_get_attachment_image_src( get_post_thumbnail_id(), 'full' ) : false;
+				if ( $feat_image_url ) {
+					$photon_url = jetpack_photon_url( $feat_image_url[0], array( 'resize' => '1920,550' ) );
+					$alt        = get_post_meta( get_post_thumbnail_id(), '_wp_attachment_image_alt', true );
+					$image      = '<img src="' . esc_url( $photon_url ) . '" width="1920" height="550" alt="' . esc_attr( $alt ) . '">';
+				} else {
+					$image = get_the_post_thumbnail( get_the_ID(), 'activello-slider' );
+				}
+				if ( ! $image ) {
+					continue;
+				}
+
+				if ( ! $started ) {
+					wp_enqueue_style( 'activello-flexslider-css' );
+					wp_enqueue_script( 'activello-flexslider-js' );
+					wp_enqueue_script( 'activello-flexslider' );
+					echo '<div class="flexslider"><ul class="slides">';
+					$started = true;
+				}
+
+				echo '<li>';
+				echo $image; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Escaped above or core thumbnail HTML.
+				echo '<div class="flex-caption">';
+				echo get_the_category_list(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Core category list markup.
+				if ( '' !== get_the_title() ) {
+					echo '<a href="' . esc_url( get_permalink() ) . '"><h2 class="entry-title">' . esc_html( get_the_title() ) . '</h2></a>';
+				}
+				echo '<div class="read-more"><a href="' . esc_url( get_permalink() ) . '">' . esc_html__( 'Read More', 'activello' ) . '</a></div>';
+				echo '</div>';
+				echo '</li>';
+			}
+			if ( $started ) {
+				echo '</ul> </div>';
+			}
+			wp_reset_postdata();
 		}
 	}
 endif;
@@ -507,7 +522,7 @@ add_filter( 'wp_theme_json_data_theme', 'activello_theme_json_customizer_colors'
 /**
  * Print the legacy "custom_css" theme mod, if a site still has one.
  *
- * Versions before core Custom CSS stored it as a theme mod; activello_setup()
+ * Versions before core Custom CSS stored it as a theme mod; an admin visit
  * migrates it, so this is a fallback. The Customizer colours that used to be
  * printed here now come from the theme.json palette and style.css.
  */
@@ -516,7 +531,7 @@ if ( ! function_exists( 'get_activello_theme_setting' ) ) {
 	function get_activello_theme_setting() {
 		$custom_css = get_theme_mod( 'custom_css' );
 
-		if ( $custom_css ) {
+		if ( is_string( $custom_css ) && $custom_css ) {
 			// Strip tags so a stored value can never break out of <style>.
 			echo '<style>' . wp_strip_all_tags( $custom_css ) . '</style>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- CSS, tags stripped.
 		}

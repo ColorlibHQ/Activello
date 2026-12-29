@@ -2,12 +2,10 @@
  * Bootstrap v3.4.1 (https://getbootstrap.com/)
  * Copyright 2011-2019 Twitter, Inc.
  * Licensed under the MIT license
- * Activello patch (3.4.1-activello.1): the jQuery version check also accepts
- * jQuery 4, and the collapse, tooltip and popover plugins only test a string
- * option against a pattern (jQuery 4's .data() objects have no prototype, so
- * testing one threw, and the tooltip's data-attribute filter calls
- * Object.prototype.hasOwnProperty instead of the missing method). The APIs
- * jQuery 4 removed are restored by assets/js/jquery-compat.js.
+ * Activello patch (3.4.1-activello.2)
+ * Support jQuery 4 and its null-prototype data objects in collapse,
+ * tooltip and popover. Avoid the jQuery helpers removed in 4.0.
+ * A modal may only load a remote URL explicitly passed by JavaScript.
  */
 
 if (typeof jQuery === 'undefined') {
@@ -640,7 +638,7 @@ if (typeof jQuery === 'undefined') {
 
     if (!$.support.transition) return complete.call(this)
 
-    var scrollSize = $.camelCase(['scroll', dimension].join('-'))
+    var scrollSize = dimension == 'height' ? 'scrollHeight' : 'scrollWidth'
 
     this.$element
       .one('bsTransitionEnd', $.proxy(complete, this))
@@ -1241,7 +1239,7 @@ if (typeof jQuery === 'undefined') {
     return this.each(function () {
       var $this = $(this)
       var data = $this.data('bs.modal')
-      var options = $.extend({}, Modal.DEFAULTS, $this.data(), typeof option == 'object' && option)
+      var options = $.extend({}, Modal.DEFAULTS, $this.data(), { remote: false }, typeof option == 'object' && option)
 
       if (!data) $this.data('bs.modal', (data = new Modal(this, options)))
       if (typeof option == 'string') data[option](_relatedTarget)
@@ -1274,7 +1272,7 @@ if (typeof jQuery === 'undefined') {
       (href && href.replace(/.*(?=#[^\s]+$)/, '')) // strip for ie7
 
     var $target = $(document).find(target)
-    var option = $target.data('bs.modal') ? 'toggle' : $.extend({ remote: !/#/.test(href) && href }, $target.data(), $this.data())
+    var option = $target.data('bs.modal') ? 'toggle' : $.extend({}, $target.data(), $this.data(), { remote: false })
 
     if ($this.is('a')) e.preventDefault()
 
@@ -1475,7 +1473,7 @@ if (typeof jQuery === 'undefined') {
     this.type      = type
     this.$element  = $(element)
     this.options   = this.getOptions(options)
-    this.$viewport = this.options.viewport && $(document).find($.isFunction(this.options.viewport) ? this.options.viewport.call(this, this.$element) : (this.options.viewport.selector || this.options.viewport))
+    this.$viewport = this.options.viewport && $(document).find(typeof this.options.viewport == 'function' ? this.options.viewport.call(this, this.$element) : (this.options.viewport.selector || this.options.viewport))
     this.inState   = { click: false, hover: false, focus: false }
 
     if (this.$element[0] instanceof document.constructor && !this.options.selector) {
@@ -2140,7 +2138,7 @@ if (typeof jQuery === 'undefined') {
     this.targets      = []
     this.scrollHeight = this.getScrollHeight()
 
-    if (!$.isWindow(this.$scrollElement[0])) {
+    if (this.$scrollElement[0] !== window) {
       offsetMethod = 'position'
       offsetBase   = this.$scrollElement.scrollTop()
     }
