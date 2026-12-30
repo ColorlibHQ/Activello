@@ -47,7 +47,7 @@ if ( ! function_exists( 'activello_main_content_bootstrap_classes' ) ) :
  * Add Bootstrap classes to the main-content-area wrapper.
  */
 	function activello_main_content_bootstrap_classes() {
-		if ( is_page_template( array( 'page-fullwidth.php', 'page-blocks.php' ) ) ) {
+		if ( is_page_template( array( 'page-fullwidth.php', 'page-blocks.php', 'page-journal.php' ) ) ) {
 			return 'col-sm-12 col-md-12';
 		}
 		return 'col-sm-12 col-md-8';
@@ -139,7 +139,7 @@ if ( ! function_exists( 'activello_setup' ) ) :
 			add_theme_support( 'customize-selective-refresh-widgets' );
 
 			// Match the editor's content width and typography to the theme's.
-			add_editor_style( array( 'assets/css/google-fonts.css', 'assets/css/editor-style.css' ) );
+			add_editor_style( array( 'assets/css/google-fonts.css', 'assets/css/editor-style.css', 'assets/css/journal.css', 'assets/css/story.css' ) );
 
 			// Enable Custom Logo
 			add_theme_support(
@@ -264,7 +264,7 @@ if ( ! function_exists( 'activello_scripts' ) ) {
 		$template_uri = get_template_directory_uri();
 
 		// Whether the front-page slider is showing; used to gate its CSS and JS.
-		$slider_active = ( is_home() || is_front_page() ) && (bool) get_theme_mod( 'activello_featured_hide' );
+		$slider_active = ( is_home() || is_front_page() ) && ! is_page_template( 'page-journal.php' ) && (bool) get_theme_mod( 'activello_featured_hide' );
 
 		// Add Bootstrap default CSS
 		wp_enqueue_style( 'activello-bootstrap', $template_uri . '/assets/css/bootstrap.min.css', array(), '3.4.1-1' );
@@ -299,6 +299,18 @@ if ( ! function_exists( 'activello_scripts' ) ) {
 		// handles only when it actually renders the slider.
 		wp_register_script( 'activello-flexslider-js', $template_uri . '/assets/js/vendor/flexslider.min.js', array( 'jquery', 'activello-jquery-compat' ), '2.7.0', true );
 		wp_register_script( 'activello-flexslider', $template_uri . '/assets/js/flexslider-custom.js', array( 'jquery', 'activello-flexslider-js' ), ACTIVELLO_VERSION, true );
+		wp_localize_script(
+			'activello-flexslider',
+			'activelloSlider',
+			array(
+				'prev'  => __( 'Previous slide', 'activello' ),
+				'next'  => __( 'Next slide', 'activello' ),
+				'pause' => __( 'Pause slideshow', 'activello' ),
+				'play'  => __( 'Play slideshow', 'activello' ),
+				/* translators: %d: Slide number. */
+				'slide' => __( 'Go to slide %d', 'activello' ),
+			)
+		);
 
 		// Main theme related functions -- plain JS, no jQuery dependency.
 		wp_enqueue_script( 'activello-functions', $template_uri . '/assets/js/functions.js', array(), ACTIVELLO_VERSION, true );
@@ -347,6 +359,7 @@ require get_template_directory() . '/inc/jetpack.php';
  * Block editor sizing.
  */
 require get_template_directory() . '/inc/block-editor.php';
+require get_template_directory() . '/inc/journal.php';
 
 /**
  * Load custom nav walker

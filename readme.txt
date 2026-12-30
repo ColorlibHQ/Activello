@@ -4,7 +4,7 @@ Tags: blog, e-commerce, custom-background, custom-colors, custom-logo, custom-me
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.7.2
+Stable tag: 1.8.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -25,6 +25,16 @@ Support forum: https://colorlib.com/wp/forums/forum/activello/
 3. Open Appearance > About Activello for the getting-started steps, and Appearance > Customize > Activello Options to set the slider, layout and colours.
 
 == Frequently Asked Questions ==
+
+= How do I try a journal homepage? =
+
+Start with a new draft page. Choose the Journal homepage template, then open Patterns > Activello and insert one of the Food, Travel or Lifestyle homepages. Edit the photographs, cover, notes and introduction. The category links and latest four posts come from your site. The second Query Loop skips the first post. Keep the two queries in the same order if you change their filters. In Customize > Activello Options > Content Options, you can optionally link to a newsletter signup page.
+
+Preview first. To switch, publish the page and select it as your static homepage in Settings > Reading. Choose a separate posts page if you want a blog index. Restore your previous Reading selection to switch back. Only the Journal template replaces the original slider and sidebar on that page. Activating the theme never selects a homepage or imports demo posts.
+
+= How do I style a story? =
+
+Insert the Photo essay pattern into a post, or choose the Reading column style for a Group, Editorial for a Quote or Photo spread for a Gallery. Your existing blocks keep their styles.
 
 = How do I turn on the featured slider? =
 
@@ -81,9 +91,37 @@ Maven Pro, Copyright The Maven Pro Project Authors
 License: SIL Open Font License 1.1
 Source: https://fonts.google.com/specimen/Maven+Pro
 
+Journal photography in assets/images/journal/ (including smaller variants)
+License: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Source: WordPress Photo Directory, https://wordpress.org/photos/license/
+Resized and converted to WebP.
+pancakes.webp by Rama Khandkar https://wordpress.org/photos/photo/7362cd64e8/
+croissants.webp by Reyes Martínez https://wordpress.org/photos/photo/48622cf2ae/
+berries.webp by mdburnette https://wordpress.org/photos/photo/2626212bd8/
+citrus.webp by Guste Cibulskyte https://wordpress.org/photos/photo/486a216f78/
+bread.webp by Mary Jane Duford https://wordpress.org/photos/photo/576654da75/
+mountains.webp by Jamie Dąbrowiecki https://wordpress.org/photos/photo/9106a12493/
+dolomites.webp by ievak https://wordpress.org/photos/photo/308684158b/
+reservoir.webp by Brian Haas https://wordpress.org/photos/photo/116a44cc30/
+capri.webp by Seth Goldstein https://wordpress.org/photos/photo/256631fcf7/
+boathouse.webp by chris_c https://wordpress.org/photos/photo/9966806c88/
+stems.webp by Tilak Bahadur Karki https://wordpress.org/photos/photo/4016a0c06d/
+pottery.webp by Jennifer Bourn https://wordpress.org/photos/photo/9726206e7c/
+bicycle.webp by Nilo Velez https://wordpress.org/photos/photo/6766ab68f5/
+bouquet.webp by Niranjan Udas https://wordpress.org/photos/photo/9696e470eb/
+coffee.webp by sujal2003 https://wordpress.org/photos/photo/4266a3a90d/
+veranda.webp by Ravi Patidar https://wordpress.org/photos/photo/82169464a5/
+
 Unless otherwise specified, all other theme files, including the screenshot and the welcome screen logo, are created by Colorlib and licensed under the GPLv2 or later.
 
 == Changelog ==
+
+= 1.8.0 =
+* Add optional Food, Travel and Lifestyle journal homepages with an editable cover, category archives, latest posts, illustrated notes, an author introduction and an optional newsletter link.
+* Add a photo essay pattern, reading column, gallery and quotation styles with matching editor previews.
+* Bundle responsive local CC0 photography. Load journal and story styles on demand and omit the slider from the new page template.
+* Make featured stories usable on phones and keyboards, with pause controls and reduced-motion support. Keep repeated social menus in a row and distinguish footer links with an underline.
+* Keep the classic layouts, menus, widget areas, slider preferences and existing homepage selection.
 
 = 1.7.2 =
 * Keep existing logos and Additional CSS when importing legacy settings.

@@ -4,7 +4,7 @@ Theme URI: https://colorlib.com/wp/themes/activello/
 Author: Colorlib
 Author URI: https://colorlib.com
 Description: Activello is a clean and minimal WordPress blog theme with a premium look and feel, well suited for food, fashion, travel, lifestyle and any other beautiful blog. It ships a full-width featured slider, a widgetized sidebar, four layout options you can set globally or per post, and Customizer options for colours, header and footer with live preview. The front end is fully responsive, built on Bootstrap, and the theme's own JavaScript runs without jQuery. Activello is WooCommerce ready, SEO friendly, translation ready and comes with over twenty bundled translations.
-Version: 1.7.2
+Version: 1.8.0
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
@@ -755,7 +755,7 @@ embed, iframe, object {
 .widget ul ul {
     padding: 10px;
 }
-.widget :is(#social, #social-2, #social-3) ul li {
+.widget :is(#social, #social-2, #social-3, nav.social-icons) ul li {
     border-bottom: 0;
 }
 .not-found-widget {
@@ -771,7 +771,7 @@ embed, iframe, object {
 	    display: block;
 	}
 }
-ul#menu-social-items, #secondary .widget .social-icons {
+ul#menu-social-items, nav.social-icons ul.social-menu, #secondary .widget .social-icons {
     margin-bottom: 0;
 }
 ul.children, ul.children li {
@@ -1743,6 +1743,10 @@ p.logged-in-as {
     padding: 50px 0;
     text-align: center;
 }
+.site-info .copyright a {
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+}
 .site-info a {
     color: #555;
 }
@@ -1796,11 +1800,11 @@ p.logged-in-as {
 /* =Social icons
 ----------------------------------------------- */
 
-:is(#social, #social-2, #social-3) li {
+:is(#social, #social-2, #social-3, nav.social-icons) li {
     display: inline-block;
 }
-:is(#social, #social-2, #social-3) li,
-:is(#social, #social-2, #social-3) ul {
+:is(#social, #social-2, #social-3, nav.social-icons) li,
+:is(#social, #social-2, #social-3, nav.social-icons) ul {
     border: 0 !important;
     list-style: none;
     padding-left: 0;
@@ -1818,15 +1822,15 @@ p.logged-in-as {
 #secondary .widget .social-icons {
     text-align: left;
 }
-:is(#social, #social-2, #social-3) a {
+:is(#social, #social-2, #social-3, nav.social-icons) a {
     color: var(--wp--preset--color--social, #696969);
     display: inline-block;
     font-size: 18px;
     list-style: none;
     text-align: center;
 }
-:is(#social, #social-2, #social-3) a:hover,
-:is(#social, #social-2, #social-3) a:focus {
+:is(#social, #social-2, #social-3, nav.social-icons) a:hover,
+:is(#social, #social-2, #social-3, nav.social-icons) a:focus {
     color: var(--wp--preset--color--social-hover, #964fb8);
 }
 .header-search-icon {
@@ -1839,7 +1843,7 @@ p.logged-in-as {
     background: transparent;
     color: var(--wp--preset--color--social-hover, #964fb8);
 }
-#footer-area :is(#social, #social-2, #social-3) a {
+#footer-area :is(#social, #social-2, #social-3, nav.social-icons) a {
     margin: 0 15px;
 }
 @media (max-width: 992px) {
@@ -2109,12 +2113,12 @@ html :where(.activello-custom-accent) input[type="button"]:focus,
 :where(.activello-custom-accent) textarea:focus {
     outline-color: var(--wp--preset--color--accent);
 }
-:where(.activello-custom-social) :is(#social, #social-2, #social-3) a,
+:where(.activello-custom-social) :is(#social, #social-2, #social-3, nav.social-icons) a,
 :where(.activello-custom-social) .header-search-icon {
     color: var(--wp--preset--color--social);
 }
-:where(.activello-custom-social-hover) :is(#social, #social-2, #social-3) a:hover,
-:where(.activello-custom-social-hover) :is(#social, #social-2, #social-3) a:focus,
+:where(.activello-custom-social-hover) :is(#social, #social-2, #social-3, nav.social-icons) a:hover,
+:where(.activello-custom-social-hover) :is(#social, #social-2, #social-3, nav.social-icons) a:focus,
 :where(.activello-custom-social-hover) .header-search-icon:hover,
 :where(.activello-custom-social-hover) .header-search-icon:focus {
     color: var(--wp--preset--color--social-hover);

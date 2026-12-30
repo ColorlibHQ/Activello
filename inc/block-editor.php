@@ -32,6 +32,10 @@ if ( ! function_exists( 'activello_editor_layout_sizes' ) ) :
 		$post_id = ( 'post.php' === $pagenow && isset( $_GET['post'] ) ) ? absint( $_GET['post'] ) : 0;
 		$size    = 'full-width' === activello_get_post_layout( $post_id ) ? '1060px' : '697px';
 
+		if ( $post_id && 'page-journal.php' === get_page_template_slug( $post_id ) ) {
+			$size = '100%';
+		}
+
 		return $theme_json->update_with(
 			array(
 				'version'  => 2,

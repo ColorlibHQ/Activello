@@ -35,10 +35,15 @@ if ( ! function_exists( 'activello_social_icons' ) ) :
 		/*
 		 * The footer prints this and so does the Activello Social widget, which
 		 * duplicated both ids on every page using the widget. Later copies are
-		 * numbered; style.css styles #social, #social-2 and #social-3.
+		 * numbered and share the nav.social-icons styles.
 		 */
 		++$count;
 		$suffix = 1 === $count ? '' : '-' . $count;
+		$label  = __( 'Social links', 'activello' );
+		if ( $count > 1 ) {
+			/* translators: %d: Social menu number on the current page. */
+			$label = sprintf( __( 'Social links %d', 'activello' ), $count );
+		}
 
 		wp_nav_menu(
 			array(
@@ -46,7 +51,7 @@ if ( ! function_exists( 'activello_social_icons' ) ) :
 				'container'            => 'nav',
 				'container_id'         => 'social' . $suffix,
 				'container_class'      => 'social-icons',
-				'container_aria_label' => __( 'Social links', 'activello' ),
+				'container_aria_label' => $label,
 				'menu_id'              => 'menu-social-items' . $suffix,
 				'menu_class'           => 'social-menu',
 				'depth'                => 1,

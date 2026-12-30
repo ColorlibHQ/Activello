@@ -96,6 +96,23 @@ function activello_customizer( $wp_customize ) {
 		)
 	);
 
+	$wp_customize->add_setting(
+		'activello_journal_newsletter',
+		array(
+			'default'           => '',
+			'sanitize_callback' => 'activello_journal_url',
+		)
+	);
+	$wp_customize->add_control(
+		'activello_journal_newsletter',
+		array(
+			'type'        => 'url',
+			'label'       => esc_html__( 'Journal newsletter URL', 'activello' ),
+			'description' => esc_html__( 'Link to your signup page below the Journal homepage. Leave blank to hide the link.', 'activello' ),
+			'section'     => 'activello_content_section',
+		)
+	);
+
 	// add setting for excerpts/full posts toggle
 	$wp_customize->add_setting(
 		'activello_excerpts',

@@ -59,7 +59,7 @@ if ( ! function_exists( 'activello_get_post_layout' ) ) :
 		$layout  = '';
 
 		if ( $post_id ) {
-			$layout = in_array( get_page_template_slug( $post_id ), array( 'page-fullwidth.php', 'page-blocks.php' ), true ) ? 'full-width' : get_post_meta( $post_id, 'site_layout', true );
+			$layout = in_array( get_page_template_slug( $post_id ), array( 'page-fullwidth.php', 'page-blocks.php', 'page-journal.php' ), true ) ? 'full-width' : get_post_meta( $post_id, 'site_layout', true );
 		}
 
 		if ( ! in_array( $layout, $layouts, true ) ) {
@@ -229,7 +229,7 @@ if ( ! function_exists( 'activello_featured_slider' ) ) :
  * Featured image slider, displayed on front page for static page and blog
  */
 	function activello_featured_slider() {
-		if ( ( is_home() || is_front_page() ) && get_theme_mod( 'activello_featured_hide' ) ) {
+		if ( ( is_home() || is_front_page() ) && ! is_page_template( 'page-journal.php' ) && get_theme_mod( 'activello_featured_hide' ) ) {
 
 			$slidecat    = get_theme_mod( 'activello_featured_cat' );
 			$slidelimit  = get_theme_mod( 'activello_featured_limit', -1 );
@@ -277,18 +277,24 @@ if ( ! function_exists( 'activello_featured_slider' ) ) :
 					wp_enqueue_style( 'activello-flexslider-css' );
 					wp_enqueue_script( 'activello-flexslider-js' );
 					wp_enqueue_script( 'activello-flexslider' );
-					echo '<div class="flexslider"><ul class="slides">';
+					echo '<div class="flexslider activello-featured" role="region" aria-label="' . esc_attr__( 'Featured posts', 'activello' ) . '"><ul class="slides">';
 					$started = true;
 				}
 
+				$title = get_the_title();
+				$url   = get_permalink();
+
+				// The headline is the single keyboard stop for all three links to this post.
 				echo '<li>';
+				echo '<a class="activello-slide-image" href="' . esc_url( $url ) . '" tabindex="-1" aria-label="' . esc_attr( '' !== $title ? $title : __( 'Read More', 'activello' ) ) . '">';
 				echo $image; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Escaped above or core thumbnail HTML.
+				echo '</a>';
 				echo '<div class="flex-caption">';
 				echo get_the_category_list(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Core category list markup.
-				if ( '' !== get_the_title() ) {
-					echo '<a href="' . esc_url( get_permalink() ) . '"><h2 class="entry-title">' . esc_html( get_the_title() ) . '</h2></a>';
+				if ( '' !== $title ) {
+					echo '<a href="' . esc_url( $url ) . '"><h2 class="entry-title">' . esc_html( $title ) . '</h2></a>';
 				}
-				echo '<div class="read-more"><a href="' . esc_url( get_permalink() ) . '">' . esc_html__( 'Read More', 'activello' ) . '</a></div>';
+				echo '<div class="read-more"><a href="' . esc_url( $url ) . '"' . ( '' !== $title ? ' tabindex="-1"' : '' ) . '>' . esc_html__( 'Read More', 'activello' ) . '</a></div>';
 				echo '</div>';
 				echo '</li>';
 			}

@@ -161,3 +161,198 @@ html[xmlns] .slides {display: block;}
   .flex-direction-nav .flex-prev { opacity: 1; left: 10px;}
   .flex-direction-nav .flex-next { opacity: 1; right: 10px;}
 }
+
+/* Activello featured posts. The first story also works without the script.
+ * Use natural caption height so larger type and long translations still fit. */
+.activello-featured .slides > li:first-child,
+.activello-featured .slides > li[aria-hidden] {
+	display: grid !important; /* FlexSlider sets display:block inline. */
+	grid-template-columns: minmax(0, 1fr);
+	grid-template-rows: 3fr 1fr;
+}
+.activello-featured .slides > li[aria-hidden="true"] {
+	pointer-events: none;
+}
+.activello-slide-image {
+	grid-area: 1 / 1 / -1;
+	display: block;
+}
+.activello-featured .slides img {
+	min-height: 100%;
+	object-fit: cover;
+}
+.activello-featured .flex-caption {
+	display: block;
+	position: relative;
+	inset: auto;
+	grid-area: 1 / 1;
+	align-self: end;
+	margin: 0 auto;
+	min-width: min(840px, 100%);
+	max-width: 100%;
+	padding: 64px 72px 0;
+	overflow-wrap: anywhere;
+	pointer-events: none;
+}
+.activello-featured .flex-caption::before {
+	content: "";
+	position: absolute;
+	z-index: -1;
+	inset: 0 0 -36%;
+	background: radial-gradient(ellipse closest-side, rgb(0 0 0 / 60%) 44%, transparent);
+}
+.activello-featured .flex-caption a {
+	pointer-events: auto;
+	color: #fff;
+}
+.activello-featured .flex-caption h2:hover {
+	color: inherit;
+}
+.activello-featured .flex-caption > a {
+	display: inline-block;
+	max-width: 100%;
+}
+.activello-featured .flex-caption h2 {
+	margin: 0;
+}
+.activello-featured .flex-caption .read-more {
+	margin-top: 20px;
+}
+.activello-featured .flex-caption a:is(:hover, :focus-visible) {
+	text-decoration: underline;
+	text-underline-offset: 0.18em;
+}
+
+/* 44px targets available without hover, including on touch screens. */
+.activello-featured .activello-slider-toggle,
+.activello-featured .flex-direction-nav a {
+	display: grid;
+	place-items: center;
+	position: absolute;
+	z-index: 10;
+	width: 44px;
+	height: 44px;
+	padding: 0;
+	border: 0;
+	border-radius: 50%;
+	color: #fff;
+	background: rgb(0 0 0 / 64%);
+	opacity: 1;
+}
+.activello-featured .activello-slider-toggle {
+	top: 12px;
+	right: 12px;
+}
+.activello-slider-toggle::before {
+	content: "";
+	border: solid transparent;
+	border-width: 8px 0 8px 13px;
+	border-left-color: currentcolor;
+	margin-left: 3px;
+}
+.activello-slider-toggle.is-playing::before {
+	border: double currentcolor;
+	border-width: 0 0 0 12px;
+	height: 15px;
+	margin: 0;
+}
+.flexslider.activello-featured .flex-direction-nav a {
+	opacity: 1;
+	top: 50%;
+	margin: -22px 0 0;
+}
+.activello-featured .flex-direction-nav .flex-prev {
+	left: 12px;
+}
+.activello-featured .flex-direction-nav .flex-next {
+	right: 12px;
+}
+.activello-featured .flex-direction-nav a::before {
+	content: "";
+	width: 12px;
+	height: 12px;
+	border: solid currentcolor;
+	border-width: 2px 2px 0 0;
+	transform: rotate(-135deg);
+	margin-left: 4px;
+}
+.activello-featured .flex-direction-nav .flex-next::before {
+	transform: rotate(45deg);
+	margin-left: -4px;
+}
+.activello-featured .flex-control-nav {
+	display: flex;
+	width: max-content;
+	max-width: 80%;
+	overflow: auto;
+	padding: 4px;
+	left: 50%;
+	transform: translateX(-50%);
+	background: rgb(0 0 0 / 60%);
+	border-radius: 20px;
+}
+.activello-featured .flex-control-nav li {
+	margin: 0;
+}
+.activello-featured .flex-control-nav li a {
+	width: 28px;
+	height: 28px;
+	border: 8px solid transparent;
+	background-clip: padding-box;
+	box-shadow: inset 0 0 0 2px #fff;
+	overflow: hidden;
+}
+.activello-featured :is(a, button):focus-visible {
+	outline: 2px solid #fff;
+	outline-offset: 2px;
+	box-shadow: 0 0 0 5px #111;
+}
+.activello-featured .flex-control-nav a:focus-visible {
+	outline-offset: -3px;
+}
+@media (max-width: 768px) {
+	.activello-featured .slides > li:first-child,
+	.activello-featured .slides > li[aria-hidden] {
+		grid-template-rows: auto auto;
+	}
+	.activello-slide-image {
+		grid-row: 1;
+	}
+	.flexslider.activello-featured .flex-direction-nav a {
+		top: clamp(90px, 21vw, 130px);
+	}
+	.activello-featured .slides img {
+		min-height: clamp(180px, 42vw, 260px);
+	}
+	.activello-featured .flex-caption {
+		grid-area: 2 / 1;
+		margin: 0;
+		padding: 18px;
+		background: #fff;
+	}
+	.activello-featured .flex-caption h2,
+	.activello-featured .flex-caption > a,
+	.activello-featured .flex-caption .read-more a {
+		color: #333;
+		border-color: currentcolor;
+		font-size: 21px;
+		line-height: 1.35;
+	}
+	.activello-featured .flex-caption .read-more {
+		margin-top: 0;
+	}
+	.activello-featured .flex-caption::before,
+	.activello-featured .flex-caption .post-categories,
+	.activello-featured .flex-caption > a + .read-more,
+	.activello-featured .flex-control-nav {
+		display: none;
+	}
+}
+@media (prefers-reduced-motion: reduce) {
+	.activello-featured .slides > li,
+	.activello-featured .flex-caption h2,
+	.activello-featured .flex-direction-nav a,
+	.activello-featured .activello-slider-toggle {
+		transition: none !important;
+	}
+}

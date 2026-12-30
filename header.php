@@ -22,6 +22,10 @@
 
 <body <?php body_class(); ?>>
 <?php wp_body_open(); ?>
+<?php
+$activello_journal      = is_page_template( 'page-journal.php' );
+$activello_show_tagline = ! in_array( get_theme_mod( 'header_show', 'logo-text' ), array( 'logo-only', 'title-only' ), true );
+?>
 <div id="page" class="hfeed site">
 	<a class="skip-link screen-reader-text" href="#content"><?php esc_html_e( 'Skip to content', 'activello' ); ?></a>
 
@@ -30,6 +34,14 @@
 			<div class="container">
 				<div class="row">
 					<div class="site-navigation-inner col-sm-12">
+						<?php if ( $activello_journal ) : ?>
+							<div id="logo">
+								<span class="site-name"><?php activello_site_name(); ?></span>
+								<?php if ( $activello_show_tagline && '' !== get_bloginfo( 'description' ) ) : ?>
+									<div class="tagline"><?php bloginfo( 'description' ); ?></div>
+								<?php endif; ?>
+							</div>
+						<?php endif; ?>
 						<div class="navbar-header">
 							<button type="button" class="btn navbar-toggle" data-toggle="collapse" data-target="#activello-primary-menu" aria-controls="activello-primary-menu" aria-expanded="false">
 								<span class="sr-only"><?php esc_html_e( 'Toggle navigation', 'activello' ); ?></span>
@@ -52,9 +64,7 @@
 			</div>
 		</nav><!-- .site-navigation -->
 
-		<?php
-		$activello_show_tagline = ! in_array( get_theme_mod( 'header_show', 'logo-text' ), array( 'logo-only', 'title-only' ), true );
-		?>
+		<?php if ( ! $activello_journal ) : ?>
 
 		<div class="container">
 			<div id="logo">
@@ -72,14 +82,17 @@
 			<?php endif; ?>
 		</div>
 
+		<?php endif; ?>
 	</header><!-- #masthead -->
 
 
 	<div id="content" class="site-content">
 
-		<div class="top-section">
-			<?php activello_featured_slider(); ?>
-		</div>
+		<?php if ( ! $activello_journal ) : ?>
+			<div class="top-section">
+				<?php activello_featured_slider(); ?>
+			</div>
+		<?php endif; ?>
 
 		<div class="container main-content-area">
 

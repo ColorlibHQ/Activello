@@ -1,0 +1,514 @@
+/* Editorial homepages. Keep layout, palette and typography local to the pattern. */
+.act-journal.wp-block-group {
+	--ink: #32241e;
+	--paper: #fffcf6;
+	--tint: #f7ecdd;
+	--tone: #943d20;
+	--rule: #decfc2;
+	--serif: Lora, Georgia, serif;
+	--sans: Montserrat, Arial, sans-serif;
+	--gutter: clamp(20px, 6vw, 104px);
+	--interval: clamp(42px, 5.3vw, 95px);
+
+	margin: 0 auto;
+	max-width: none;
+	color: var(--ink);
+	background-color: var(--paper);
+	font: 400 17px/1.7 var(--serif);
+	overflow-wrap: anywhere;
+	container: journal / inline-size;
+}
+.act-journal.act-travel {
+	--ink: #1d312f;
+	--paper: #fff;
+	--tint: #ecf1f0;
+	--tone: #275b60;
+	--rule: #c9d6d3;
+}
+.act-journal.act-lifestyle {
+	--ink: #233832;
+	--paper: #fbfaf5;
+	--tint: #e8ebe1;
+	--tone: #485e43;
+	--rule: #d3d5ca;
+}
+.act-journal :where(.wp-block-group, p, figure, ul, li, h1, h2, h3, .wp-block-query) {
+	margin: 0;
+	padding: 0;
+	min-width: 0;
+}
+.act-journal :is(h1, h2, h3) {
+	color: inherit;
+	text-transform: none;
+	font: 400 clamp(31px, 3.5vw, 56px)/1.14 var(--serif);
+	letter-spacing: -0.045em;
+	text-wrap: balance;
+}
+.act-journal :is(h1, h2, h3) em {
+	color: var(--tone);
+	font-weight: 400;
+}
+.act-journal p {
+	line-height: 1.7;
+	margin: 0;
+}
+.act-journal :is(.wp-block-image, .wp-block-post-featured-image) {
+	margin: 0;
+}
+.act-journal figure img {
+	width: 100%;
+	max-width: none;
+	object-fit: cover;
+	border: none;
+	display: block;
+}
+.act-journal a {
+	color: inherit;
+	text-decoration: none;
+}
+.act-journal a:is(:hover, :focus-visible) {
+	color: inherit;
+	text-decoration: underline;
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.18em;
+}
+.act-journal .act-kicker,
+.act-journal .wp-block-post-terms,
+.act-journal .wp-block-post-date,
+.act-journal .act-jump,
+.act-journal .wp-block-read-more {
+	font: 700 11px/1.65 var(--sans);
+	text-transform: uppercase;
+	color: var(--tone);
+	letter-spacing: 0.16em;
+}
+.act-journal .act-cover {
+	display: grid;
+	grid-template-columns: 55% 45%;
+	background: var(--tint);
+	isolation: isolate;
+}
+.act-journal .act-cover-image {
+	position: relative;
+	align-self: stretch;
+	min-height: clamp(440px, 41vw, 780px);
+}
+.act-journal .act-cover-image img {
+	position: absolute;
+	inset: 0;
+	height: 100%;
+}
+.act-journal .act-deck {
+	align-self: center;
+	padding: 55px 11%;
+	position: relative;
+	z-index: 1;
+}
+.act-journal .act-deck .act-kicker {
+	display: flex;
+	align-items: center;
+	gap: 15px;
+}
+.act-journal .act-deck .act-kicker::before {
+	content: "";
+	flex: 0 0 38px;
+	height: 1px;
+	background-color: currentcolor;
+}
+.act-journal .act-deck h1 {
+	font-size: clamp(48px, 5.6vw, 106px);
+	letter-spacing: -0.062em;
+	line-height: 1.04;
+	margin: 0.3em 0;
+}
+.act-journal .act-deck h1 em {
+	display: block;
+}
+.act-journal .act-intro {
+	font-size: clamp(17px, 1.3vw, 21px);
+	max-width: 37ch;
+	text-wrap: pretty;
+}
+.act-journal .act-jump {
+	margin-top: 30px;
+}
+.act-journal .act-jump a,
+.act-journal .wp-block-read-more {
+	display: inline-flex;
+	align-items: center;
+	gap: 18px;
+	border-bottom: 1px solid;
+	color: inherit;
+	padding-block: 10px;
+}
+.act-journal .act-jump a::after,
+.act-journal .wp-block-read-more::after {
+	content: "";
+	width: 9px;
+	height: 9px;
+	border-block-end: 1.5px solid;
+	border-inline-end: 1.5px solid;
+	transform: rotate(45deg);
+	margin: -3px 4px 0 0;
+}
+.act-journal .wp-block-read-more::after {
+	transform: rotate(-45deg);
+	margin-top: 0;
+}
+.act-journal .act-jump a:hover,
+.act-journal .wp-block-read-more:hover {
+	text-decoration: none;
+	border-width: 2px;
+	padding-bottom: 9px;
+}
+
+/* Place the travel heading over the shaded end of the landscape. */
+.act-travel .act-cover {
+	grid-template-columns: minmax(0, 1fr);
+	color: white;
+	background: #182b36;
+}
+.act-travel .act-cover > * {
+	grid-area: 1 / 1;
+}
+.act-travel .act-cover-image {
+	min-height: clamp(510px, 45vw, 845px);
+}
+.act-travel .act-cover-image img {
+	object-position: 50% 68%;
+}
+.act-travel .act-cover::after {
+	content: "";
+	grid-area: 1 / 1;
+	background: linear-gradient(90deg, rgb(6 22 33 / 79%), rgb(6 22 33 / 60%) 33%, transparent 79%);
+	position: relative;
+	pointer-events: none;
+}
+.act-travel .act-deck {
+	--tone: white;
+
+	max-width: min(60%, 990px);
+	padding: 65px var(--gutter);
+}
+.act-travel .act-deck h1 {
+	font-size: clamp(58px, 6.6vw, 122px);
+	margin-block: 0.22em;
+}
+.act-travel .act-intro {
+	max-width: 36ch;
+}
+
+/* Two overlapping photographs, both editable Image blocks. */
+.act-lifestyle .act-cover {
+	grid-template-columns: 45% 21% 1fr;
+	grid-template-rows: 1fr;
+	background: var(--paper);
+	padding: clamp(26px, 3vw, 52px) var(--gutter) clamp(32px, 3.5vw, 68px);
+}
+.act-lifestyle .act-deck {
+	grid-area: 1 / 1 / 2 / 2;
+	padding: 32px 3% 32px 0;
+}
+.act-lifestyle .act-cover-image {
+	grid-area: 1 / 2 / 2 / 4;
+	width: 77%;
+	justify-self: end;
+	margin-bottom: 3vw;
+	min-height: clamp(425px, 39vw, 710px);
+}
+.act-lifestyle .act-inset {
+	grid-area: 1 / 2 / 2 / 3;
+	z-index: 1;
+	align-self: end;
+	border: clamp(6px, 0.65vw, 11px) solid var(--paper);
+	border-left-width: 0;
+	border-bottom-width: 0;
+}
+.act-lifestyle .act-inset img {
+	aspect-ratio: 1/1.12;
+}
+.act-journal ul.act-topics {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 0;
+	list-style: none;
+	border-block: 1px solid var(--rule);
+	margin: 0;
+	padding: 12px var(--gutter);
+	line-height: 1;
+}
+.act-journal .act-topics li {
+	font: italic 400 clamp(16px, 1.42vw, 23px)/1.3 var(--serif);
+	display: flex;
+	align-items: center;
+}
+.act-journal .act-topics a {
+	padding: 10px clamp(13px, 2.6vw, 52px);
+}
+.act-journal .act-topics li + li::before {
+	content: "";
+	width: 4px;
+	height: 4px;
+	border-radius: 50%;
+	background: var(--tone);
+}
+.act-journal :is(.act-notes, .act-posts, .act-author) {
+	width: min(calc(100% - 2 * var(--gutter)), 1340px);
+	margin: 0 auto;
+	scroll-margin-top: 40px;
+}
+.act-journal .act-notes {
+	padding-block: var(--interval);
+}
+.act-journal .act-section-title {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px 25px;
+	margin-bottom: clamp(25px, 2.6vw, 42px);
+}
+.act-journal .act-section-title::before {
+	content: "";
+	flex: 1;
+	height: 1px;
+	background: var(--rule);
+	order: 1;
+}
+.act-journal .act-section-title p {
+	order: 2;
+}
+.act-journal .act-triptych,
+.act-journal .act-grid .activello-timeline {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: clamp(20px, 2.7vw, 56px);
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+.act-journal .act-note img,
+.act-journal .act-grid .wp-block-post-featured-image img {
+	aspect-ratio: 1.36;
+}
+.act-travel .act-note img {
+	aspect-ratio: 4/5;
+}
+.act-lifestyle .act-note img {
+	aspect-ratio: 1;
+}
+.act-journal .act-note h3,
+.act-journal .act-grid .wp-block-post-title {
+	font-size: clamp(23px, 2.1vw, 36px);
+	line-height: 1.22;
+	margin: 0.75em 0 0.42em;
+}
+.act-journal .act-note p {
+	font-size: 16px;
+	text-wrap: pretty;
+}
+.act-journal .act-posts:has(.wp-block-post-template) {
+	padding-bottom: var(--interval);
+	border-bottom: 1px solid var(--rule);
+}
+.act-journal .wp-block-query:not(:has(.wp-block-post-template)),
+.act-journal .act-topics:not(:has(a, option)) {
+	display: none;
+}
+.act-journal .activello-timeline {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+.act-journal .activello-timeline > li {
+	margin: 0;
+	padding: 0;
+}
+.act-journal .act-feature {
+	background-color: var(--tint);
+	margin-top: var(--interval);
+}
+.act-journal .act-feature .activello-timeline > li {
+	display: flex;
+	align-items: stretch;
+}
+.act-journal .act-feature .wp-block-post-featured-image {
+	flex: 1 1 51%;
+	position: relative;
+	min-height: 370px;
+}
+.act-journal .act-feature .wp-block-post-featured-image img {
+	position: absolute;
+	inset: 0;
+	height: 100%;
+}
+.act-journal .act-feature .act-post-copy {
+	flex: 1 1 49%;
+	padding: clamp(30px, 4vw, 74px);
+	box-sizing: border-box;
+	align-self: center;
+}
+.act-journal .act-feature .wp-block-post-title {
+	font-size: clamp(30px, 3vw, 56px);
+	margin: 0.4em 0;
+}
+.act-journal .act-post-copy .wp-block-post-date {
+	font-size: 11px;
+	color: inherit;
+	font-weight: 400;
+	letter-spacing: 0.08em;
+	margin: 1.3em 0 0;
+}
+.act-journal .act-feature .wp-block-read-more {
+	margin-top: 1.35em;
+	color: var(--tone);
+}
+.act-journal .act-grid {
+	margin-top: calc(var(--interval) * 0.72);
+}
+.act-journal .act-grid .act-post-copy {
+	border-top: 1px solid var(--rule);
+	padding-top: 24px;
+}
+.act-journal .act-grid figure + .act-post-copy {
+	border: none;
+}
+.act-journal .act-grid .wp-block-post-title {
+	margin-top: 0.36em;
+}
+.act-journal .act-grid .act-post-copy:has(.wp-block-post-title:not(:empty)) + .act-untitled-link {
+	display: none;
+}
+.act-journal .act-author {
+	display: grid;
+	grid-template-columns: 38% minmax(0, 1fr);
+	gap: var(--gutter);
+	align-items: center;
+	padding-block: var(--interval);
+	border-top: 1px solid var(--rule);
+}
+.act-journal .act-author img {
+	aspect-ratio: 1.42;
+}
+.act-journal .act-letter {
+	max-width: 56ch;
+}
+.act-journal .act-author h2 {
+	font-size: clamp(30px, 3.1vw, 52px);
+	margin: 0.42em 0;
+}
+@container journal (width < 940px) {
+	.act-journal .act-deck h1 {
+		font-size: clamp(42px, 6.3cqw, 60px);
+	}
+	.act-journal .act-deck {
+		padding: 34px 8%;
+	}
+	.act-travel .act-deck {
+		max-width: 68%;
+	}
+	.act-lifestyle .act-deck {
+		padding-inline-start: 0;
+	}
+	.act-journal .act-note p {
+		font-size: 15px;
+	}
+	.act-journal .act-author {
+		grid-template-columns: 32% minmax(0, 1fr);
+	}
+	.act-journal .act-author img {
+		aspect-ratio: 4/5;
+	}
+}
+@container journal (width < 740px) {
+	.act-journal .act-cover,
+	.act-journal .act-triptych,
+	.act-journal .act-grid .activello-timeline,
+	.act-journal .act-author {
+		grid-template-columns: minmax(0, 1fr);
+	}
+	.act-journal .act-cover-image {
+		min-height: 0;
+		aspect-ratio: 1.38;
+		width: 100%;
+	}
+	.act-journal .act-deck {
+		padding: 34px var(--gutter) 40px;
+		max-width: none;
+	}
+	.act-journal .act-deck h1 {
+		font-size: clamp(42px, 11.6cqw, 67px);
+	}
+	.act-journal .act-intro {
+		font-size: 16px;
+		line-height: 1.55;
+	}
+	.act-journal .act-jump {
+		margin-top: 16px;
+	}
+	.act-travel .act-cover-image {
+		min-height: 530px;
+		aspect-ratio: auto;
+	}
+	.act-travel .act-cover::after {
+		background: linear-gradient(0deg, rgb(6 22 33 / 95%), rgb(6 22 33 / 70%) 57%, transparent 100%);
+	}
+	.act-travel .act-deck {
+		align-self: end;
+		padding-top: 150px;
+	}
+	.act-travel .act-deck h1 {
+		font-size: clamp(48px, 13cqw, 74px);
+	}
+	.act-lifestyle .act-cover {
+		grid-template-columns: 40% 1fr;
+		grid-template-rows: auto auto;
+		padding-bottom: 0;
+	}
+	.act-lifestyle .act-cover-image {
+		grid-area: 1 / 1 / 2 / 3;
+		width: 78%;
+		aspect-ratio: 1.06;
+		margin-bottom: 24px;
+	}
+	.act-lifestyle .act-inset {
+		grid-area: 1 / 1 / 2 / 2;
+	}
+	.act-lifestyle .act-deck {
+		grid-area: 2 / 1 / 3 / 3;
+		padding-inline: 0;
+	}
+	.act-journal ul.act-topics {
+		padding: 8px 12px;
+	}
+	.act-journal .act-topics a {
+		padding-inline: 10px;
+	}
+	.act-journal .act-section-title {
+		display: block;
+	}
+	.act-journal .act-section-title p {
+		margin-top: 10px;
+	}
+	.act-journal .act-triptych,
+	.act-journal .act-grid .activello-timeline {
+		gap: 36px;
+	}
+	.act-journal .act-feature .activello-timeline > li {
+		display: block;
+	}
+	.act-journal .act-feature .wp-block-post-featured-image {
+		min-height: 0;
+		aspect-ratio: 1.38;
+	}
+	.act-journal .act-feature .act-post-copy {
+		padding: 28px 22px;
+	}
+	.act-journal .act-note img,
+	.act-journal .act-author img {
+		aspect-ratio: 1.35;
+	}
+	.act-journal .act-author {
+		gap: 28px;
+	}
+}

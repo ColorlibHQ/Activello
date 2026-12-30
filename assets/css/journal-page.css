@@ -1,0 +1,174 @@
+/* Page chrome only. Keep the classic header, widget columns and post canvas elsewhere. */
+.page-template-page-journal #masthead .navbar {
+	box-shadow: none;
+	border-bottom: 1px solid #e8e4de;
+}
+.page-template-page-journal #masthead .container {
+	width: min(88%, 1340px);
+	max-width: none;
+	padding: 0;
+}
+.page-template-page-journal .site-navigation-inner {
+	display: flex;
+	align-items: center;
+	gap: 25px;
+	min-height: 90px;
+}
+.page-template-page-journal #logo {
+	flex-shrink: 0;
+	max-width: 39%;
+	padding: 15px 0;
+	text-align: start;
+	line-height: 1;
+	overflow-wrap: anywhere;
+}
+.page-template-page-journal #logo .navbar-brand {
+	margin: 0;
+	font: italic 700 clamp(25px, 2.45vw, 42px)/1.16 Lora, Georgia, serif;
+	letter-spacing: -0.055em;
+	color: #282924;
+}
+.page-template-page-journal #logo .tagline {
+	font-size: 11px;
+	line-height: 1.5;
+	margin-top: 5px;
+}
+.page-template-page-journal #logo img {
+	max-height: 78px;
+	object-fit: contain;
+	width: auto;
+}
+.page-template-page-journal #activello-primary-menu {
+	flex: 1;
+	min-width: 0;
+}
+.page-template-page-journal #activello-primary-menu > ul {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	float: none;
+	margin: 0;
+	gap: 0 clamp(16px, 2.55vw, 44px);
+}
+.page-template-page-journal #activello-primary-menu > ul > li {
+	margin: 0;
+}
+.page-template-page-journal #activello-primary-menu > ul > li > a {
+	font: 700 11px/1.5 Montserrat, Arial, sans-serif;
+	letter-spacing: 0.13em;
+	padding: 15px 0;
+	color: #302f2b;
+	overflow-wrap: anywhere;
+}
+.page-template-page-journal #activello-primary-menu > ul > li > a:is(:hover, :focus) {
+	text-decoration: underline;
+	text-underline-offset: 6px;
+}
+.page-template-page-journal .nav-search {
+	flex-shrink: 0;
+	padding: 0;
+}
+.page-template-page-journal .nav-search form {
+	display: flex;
+	align-items: center;
+	border-bottom: 1px solid #b6b2a9;
+}
+.page-template-page-journal .nav-search input {
+	background: transparent;
+	color: #242420;
+	font: 14px/1.6 Lora, Georgia, serif;
+	width: clamp(75px, 8vw, 140px);
+	padding: 6px 2px;
+}
+.page-template-page-journal .nav-search input::placeholder {
+	color: #625e58;
+}
+.page-template-page-journal .header-search-icon {
+	font-size: 16px;
+	color: #282924;
+	padding: 8px;
+	margin: 0;
+	background: transparent;
+}
+.page-template-page-journal #content .main-content-area,
+.page-template-page-journal .main-content-area > .row,
+.page-template-page-journal .main-content-inner,
+.page-template-page-journal #main,
+.page-template-page-journal #main > .entry-content {
+	width: 100%;
+	max-width: none;
+	margin: 0;
+	padding: 0;
+	float: none;
+}
+.page-template-page-journal #main > .entry-content > :not(.act-journal, .alignfull) {
+	max-width: min(90%, 1060px);
+	margin-inline: auto;
+}
+.page-template-page-journal #main .post-password-form {
+	padding: 60px 0;
+}
+.page-template-page-journal .act-newsletter {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-wrap: wrap;
+	gap: 25px 6vw;
+	padding: 45px 6%;
+	color: #fff;
+	background: #252e2b;
+	text-align: center;
+}
+.page-template-page-journal .act-newsletter h2 {
+	margin: 0;
+	color: inherit;
+	font: italic 400 clamp(27px, 3vw, 42px)/1.25 Lora, Georgia, serif;
+	letter-spacing: -0.035em;
+}
+.page-template-page-journal .act-newsletter a {
+	color: inherit;
+	font: 700 11px/1.65 Montserrat, sans-serif;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	text-decoration: underline;
+	text-underline-offset: 7px;
+}
+.page-template-page-journal :is(a, button, input):focus-visible {
+	outline: 2px solid currentcolor;
+	outline-offset: 4px;
+}
+@media (max-width: 768px) {
+	.page-template-page-journal #masthead .container {
+		width: 90%;
+	}
+	.page-template-page-journal .site-navigation-inner {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) auto;
+		gap: 0;
+		min-height: 74px;
+	}
+	.page-template-page-journal #logo {
+		max-width: 100%;
+	}
+	.page-template-page-journal .navbar-header {
+		margin: 0;
+	}
+	.page-template-page-journal #activello-primary-menu {
+		grid-column: 1 / -1;
+		width: 100%;
+		margin: 0;
+	}
+	.page-template-page-journal #activello-primary-menu > ul {
+		display: block;
+	}
+	.page-template-page-journal .site-navigation-inner .nav-search {
+		grid-column: 1 / -1;
+		padding: 0 0 20px;
+	}
+	.page-template-page-journal #activello-primary-menu:not(.in) + .nav-search {
+		display: none;
+	}
+	.page-template-page-journal .nav-search input {
+		flex: 1;
+	}
+}

@@ -46,3 +46,12 @@ custom Accent colour shows here too.
 	border: 1px solid #ddd;
 	padding: 8px;
 }
+
+/* Gutenberg writes height:auto inline. Match the fixed desktop and mobile cover slots. */
+.editor-styles-wrapper .act-journal .act-cover-image img {
+	height: 100% !important;
+}
+
+.is-root-container > .wp-block-group.act-journal {
+	max-width: none;
+}

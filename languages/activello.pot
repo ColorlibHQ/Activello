@@ -2,21 +2,21 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Activello 1.7.2\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/activello\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"Project-Id-Version: Activello 1.8.0\n"
+"Report-Msgid-Bugs-To: https://www.colorlib.com/\n"
+"Last-Translator: Colorlib <office@colorlib.com>\n"
+"Language-Team: Colorlib <office@colorlib.com>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-29T13:56:06+00:00\n"
+"POT-Creation-Date: 2026-12-30T13:38:43+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: activello\n"
 
 #. Theme Name of the theme
 #: style.css
-#: inc/block-editor.php:57
+#: inc/block-editor.php:61
 msgid "Activello"
 msgstr ""
 
@@ -219,63 +219,85 @@ msgstr ""
 msgid "Sidebar"
 msgstr ""
 
-#: functions.php:378
+#: functions.php:306
+msgid "Previous slide"
+msgstr ""
+
+#: functions.php:307
+msgid "Next slide"
+msgstr ""
+
+#: functions.php:308
+msgid "Pause slideshow"
+msgstr ""
+
+#: functions.php:309
+msgid "Play slideshow"
+msgstr ""
+
+#. translators: %d: Slide number.
+#: functions.php:311
+#, php-format
+msgid "Go to slide %d"
+msgstr ""
+
+#: functions.php:391
 msgid "Left Sidebar"
 msgstr ""
 
-#: functions.php:379
+#: functions.php:392
 msgid "Right Sidebar"
 msgstr ""
 
-#: functions.php:380
+#: functions.php:393
 msgid "No Sidebar"
 msgstr ""
 
-#: functions.php:381
+#: functions.php:394
 msgid "Full Width"
 msgstr ""
 
-#: functions.php:384
+#: functions.php:397
 msgid "Logo Only"
 msgstr ""
 
-#: functions.php:385
+#: functions.php:398
 msgid "Logo + Tagline"
 msgstr ""
 
-#: functions.php:386
+#: functions.php:399
 msgid "Title Only"
 msgstr ""
 
-#: functions.php:387
+#: functions.php:400
 msgid "Title + Tagline"
 msgstr ""
 
-#: functions.php:464
+#: functions.php:477
 #: searchform.php:13
 msgid "Search for:"
 msgstr ""
 
-#: functions.php:465
+#: functions.php:478
 msgctxt "search placeholder"
 msgid "Search"
 msgstr ""
 
-#: functions.php:466
+#: functions.php:479
 #: searchform.php:16
 msgctxt "submit button"
 msgid "Search"
 msgstr ""
 
-#: header.php:26
+#: header.php:30
 msgid "Skip to content"
 msgstr ""
 
-#: header.php:29
+#: header.php:33
 msgid "Primary"
 msgstr ""
 
-#: header.php:35
+#: header.php:47
 msgid "Toggle navigation"
 msgstr ""
 
@@ -322,93 +344,101 @@ msgstr ""
 msgid "Content Options"
 msgstr ""
 
-#: inc/customizer.php:115
+#: inc/customizer.php:110
+msgid "Journal newsletter URL"
+msgstr ""
+
+#: inc/customizer.php:111
+msgid "Link to your signup page below the Journal homepage. Leave blank to hide the link."
+msgstr ""
+
+#: inc/customizer.php:132
 msgid "Show post excerpts?"
 msgstr ""
 
-#: inc/customizer.php:138
+#: inc/customizer.php:155
 msgid "Show only one category in archives?"
 msgstr ""
 
-#: inc/customizer.php:159
+#: inc/customizer.php:176
 msgid "Display Comments on Static Pages?"
 msgstr ""
 
-#: inc/customizer.php:169
+#: inc/customizer.php:186
 msgid "Slider Options"
 msgstr ""
 
-#: inc/customizer.php:188
+#: inc/customizer.php:205
 msgid "Choose a category"
 msgstr ""
 
-#: inc/customizer.php:207
+#: inc/customizer.php:224
 msgid "Limit posts"
 msgstr ""
 
-#: inc/customizer.php:208
+#: inc/customizer.php:225
 msgid "How many posts the slider shows. -1 shows every post with a featured image."
 msgstr ""
 
-#: inc/customizer.php:232
+#: inc/customizer.php:249
 msgid "Show Slider"
 msgstr ""
 
-#: inc/customizer.php:242
+#: inc/customizer.php:259
 msgid "Layout Options"
 msgstr ""
 
-#: inc/customizer.php:259
+#: inc/customizer.php:276
 msgid "Website Layout Options"
 msgstr ""
 
-#: inc/customizer.php:262
+#: inc/customizer.php:279
 msgid "Choose between different layout options to be used as default"
 msgstr ""
 
-#: inc/customizer.php:277
+#: inc/customizer.php:294
 msgid "Blog Posts Layout Options"
 msgstr ""
 
-#: inc/customizer.php:280
+#: inc/customizer.php:297
 msgid "Choose how you want your posts to look on the Blog Page"
 msgstr ""
 
-#: inc/customizer.php:282
+#: inc/customizer.php:299
 msgid "Two full width posts then half width posts"
 msgstr ""
 
-#: inc/customizer.php:283
+#: inc/customizer.php:300
 msgid "Full width posts"
 msgstr ""
 
-#: inc/customizer.php:300
+#: inc/customizer.php:317
 msgid "Accent Color"
 msgstr ""
 
-#: inc/customizer.php:301
-#: inc/customizer.php:320
-#: inc/customizer.php:339
+#: inc/customizer.php:318
+#: inc/customizer.php:337
+#: inc/customizer.php:356
 msgid "Default used if no color is selected"
 msgstr ""
 
-#: inc/customizer.php:319
+#: inc/customizer.php:336
 msgid "Social Icon Color"
 msgstr ""
 
-#: inc/customizer.php:338
+#: inc/customizer.php:355
 msgid "Social Icon Hover Color"
 msgstr ""
 
-#: inc/customizer.php:349
+#: inc/customizer.php:366
 msgid "Footer"
 msgstr ""
 
-#: inc/customizer.php:372
+#: inc/customizer.php:389
 msgid "Copyright Text"
 msgstr ""
 
-#: inc/customizer.php:373
+#: inc/customizer.php:390
 msgid "Basic HTML such as links is allowed."
 msgstr ""
 
@@ -428,7 +458,12 @@ msgstr ""
 msgid "Submit"
 msgstr ""
 
-#: inc/extras.php:291
+#: inc/extras.php:280
+msgid "Featured posts"
+msgstr ""
+
+#: inc/extras.php:289
+#: inc/extras.php:297
 #: template-parts/content-grid.php:32
 #: template-parts/content.php:65
 #: template-parts/content.php:93
@@ -436,35 +471,47 @@ msgid "Read More"
 msgstr ""
 
 #. translators: 1: link to Colorlib, 2: link to WordPress
-#: inc/extras.php:308
+#: inc/extras.php:314
 #, php-format
 msgid "Theme by %1$s Powered by %2$s"
 msgstr ""
 
-#: inc/extras.php:365
+#: inc/extras.php:371
 msgid "All"
 msgstr ""
 
 #. translators: %s: comment author link
-#: inc/extras.php:399
+#: inc/extras.php:405
 #, php-format
 msgid "<cite class=\"fn\">%s</cite> <span class=\"says\">says:</span>"
 msgstr ""
 
 #. translators: 1: date, 2: time
-#: inc/extras.php:412
+#: inc/extras.php:418
 #, php-format
 msgid "%1$s at %2$s"
 msgstr ""
 
-#: inc/extras.php:416
+#: inc/extras.php:422
 #: template-parts/content-grid.php:16
 #: template-parts/content-page.php:33
 msgid "Edit"
 msgstr ""
 
-#: inc/extras.php:422
+#: inc/extras.php:428
 msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: inc/journal.php:34
+msgid "Reading column"
+msgstr ""
+
+#: inc/journal.php:38
+msgid "Editorial"
+msgstr ""
+
+#: inc/journal.php:42
+msgid "Photo spread"
 msgstr ""
 
 #: inc/metaboxes.php:16
@@ -492,8 +539,14 @@ msgctxt "nav menu location"
 msgid "Social Menu"
 msgstr ""
 
-#: inc/socialnav.php:49
+#: inc/socialnav.php:42
 msgid "Social links"
+msgstr ""
+
+#. translators: %d: Social menu number on the current page.
+#: inc/socialnav.php:45
+#, php-format
+msgid "Social links %d"
 msgstr ""
 
 #: inc/template-tags.php:22
@@ -737,6 +790,18 @@ msgstr ""
 msgid "Full-width(no sidebar)"
 msgstr ""
 
+#. Template Name of the theme
+msgid "Journal homepage"
+msgstr ""
+
+#: page-journal.php:38
+msgid "Letters from the journal"
+msgstr ""
+
+#: page-journal.php:39
+msgid "Join the newsletter"
+msgstr ""
+
 #: patterns/about-author.php
 msgctxt "Pattern title"
 msgid "About the author"
@@ -774,6 +839,317 @@ msgstr ""
 
 #: patterns/newsletter-call-to-action.php:24
 msgid "Subscribe"
+msgstr ""
+
+#: patterns/page-food.php
+msgctxt "Pattern title"
+msgid "Food journal homepage"
+msgstr ""
+
+#: patterns/page-food.php
+#: patterns/page-lifestyle.php
+#: patterns/page-travel.php
+msgctxt "Pattern description"
+msgid "Use with the Journal homepage template. Includes category links, illustrated notes, the four latest posts and an author introduction."
+msgstr ""
+
+#: patterns/page-food.php:16
+msgid "A stack of pancakes with berry preserves, strawberries and a sprig of mint"
+msgstr ""
+
+#: patterns/page-food.php:21
+msgid "The breakfast issue"
+msgstr ""
+
+#: patterns/page-food.php:25
+msgid "Sunday at <em>the table</em>"
+msgstr ""
+
+#: patterns/page-food.php:29
+msgid "Buttermilk pancakes, a spoonful of warm berry jam and the second pot of coffee. Breakfast worth lingering over."
+msgstr ""
+
+#: patterns/page-food.php:33
+msgid "Read the kitchen notes"
+msgstr ""
+
+#: patterns/page-food.php:79
+msgid "The breakfast table"
+msgstr ""
+
+#: patterns/page-food.php:83
+msgid "Three kitchen notes"
+msgstr ""
+
+#: patterns/page-food.php:90
+msgid "Layers of golden pastry on a plate of croissants"
+msgstr ""
+
+#: patterns/page-food.php:94
+msgid "Flakes on the table"
+msgstr ""
+
+#: patterns/page-food.php:98
+msgid "Give yesterday’s croissants five minutes in a warm oven. Split one while the centre is still soft."
+msgstr ""
+
+#: patterns/page-food.php:104
+msgid "Fresh strawberries in a cardboard punnet"
+msgstr ""
+
+#: patterns/page-food.php:108
+msgid "A quick berry jam"
+msgstr ""
+
+#: patterns/page-food.php:112
+msgid "Crush two handfuls of strawberries with a spoonful of sugar. Simmer until the juice coats the back of a spoon."
+msgstr ""
+
+#: patterns/page-food.php:118
+msgid "A lemon being squeezed in a brass citrus press"
+msgstr ""
+
+#: patterns/page-food.php:122
+msgid "A squeeze of lemon"
+msgstr ""
+
+#: patterns/page-food.php:126
+msgid "Stir a little fresh juice into the berries off the heat. Taste again before adding more sugar."
+msgstr ""
+
+#: patterns/page-food.php:134
+msgid "A flour-dusted sourdough loaf on a wooden board"
+msgstr ""
+
+#: patterns/page-food.php:139
+msgid "Behind the recipes"
+msgstr ""
+
+#: patterns/page-food.php:143
+msgid "Hi, I’m Lena."
+msgstr ""
+
+#: patterns/page-food.php:147
+msgid "I started writing down recipes when I realised my mother’s “one cup” was an old blue teacup. These days I test them in my own kitchen, with a scale and a few very willing neighbours."
+msgstr ""
+
+#: patterns/page-lifestyle.php
+msgctxt "Pattern title"
+msgid "Lifestyle journal homepage"
+msgstr ""
+
+#: patterns/page-lifestyle.php:16
+msgid "Dried white flowers in a slender vase against a deep green wall"
+msgstr ""
+
+#: patterns/page-lifestyle.php:21
+msgid "Home & everyday life"
+msgstr ""
+
+#: patterns/page-lifestyle.php:25
+msgid "The art of <em>staying in</em>"
+msgstr ""
+
+#: patterns/page-lifestyle.php:29
+msgid "Flowers drying by the window, bowls gathered on our travels and a quiet hour to rearrange the shelves."
+msgstr ""
+
+#: patterns/page-lifestyle.php:33
+msgid "Open the notebook"
+msgstr ""
+
+#: patterns/page-lifestyle.php:38
+msgid "Stacks of shallow terracotta bowls by a blue window"
+msgstr ""
+
+#: patterns/page-lifestyle.php:83
+msgid "A Saturday notebook"
+msgstr ""
+
+#: patterns/page-lifestyle.php:87
+msgid "Little rituals"
+msgstr ""
+
+#: patterns/page-lifestyle.php:94
+msgid "A mint green bicycle with a basket beside a brick wall"
+msgstr ""
+
+#: patterns/page-lifestyle.php:98
+msgid "The long way home"
+msgstr ""
+
+#: patterns/page-lifestyle.php:102
+msgid "I take the lane behind the old bakery on market days. It adds ten minutes and goes past every front garden on the street."
+msgstr ""
+
+#: patterns/page-lifestyle.php:108
+msgid "A bunch of pink chrysanthemums with white and purple flowers"
+msgstr ""
+
+#: patterns/page-lifestyle.php:112
+msgid "One bunch, three rooms"
+msgstr ""
+
+#: patterns/page-lifestyle.php:116
+msgid "The tall stems go in a jug on the table. I snip the short ones for a pair of small glasses by the bed and the sink."
+msgstr ""
+
+#: patterns/page-lifestyle.php:122
+msgid "Two coffees and a spiral pastry on a dark café table"
+msgstr ""
+
+#: patterns/page-lifestyle.php:126
+msgid "A table for two"
+msgstr ""
+
+#: patterns/page-lifestyle.php:130
+msgid "Our standing Saturday plan is coffee and a pastry to share. Whoever gets there first takes the seat facing the door."
+msgstr ""
+
+#: patterns/page-lifestyle.php:138
+msgid "A short stack of books on a sunlit veranda"
+msgstr ""
+
+#: patterns/page-lifestyle.php:143
+msgid "A note from the editor"
+msgstr ""
+
+#: patterns/page-lifestyle.php:147
+msgid "Hello, I’m June."
+msgstr ""
+
+#: patterns/page-lifestyle.php:151
+msgid "I write from the small table on my balcony, usually with a library book propping up one leg. This is where I keep the ideas I’ve tried at home and the things I’d happily do twice."
+msgstr ""
+
+#: patterns/page-travel.php
+msgctxt "Pattern title"
+msgid "Travel journal homepage"
+msgstr ""
+
+#: patterns/page-travel.php:16
+#: patterns/story.php:51
+msgid "Sun breaking through cloud above a line of dark firs and distant snow peaks"
+msgstr ""
+
+#: patterns/page-travel.php:21
+msgid "Field journal / The Alps"
+msgstr ""
+
+#: patterns/page-travel.php:25
+msgid "Above the <em>tree line</em>"
+msgstr ""
+
+#: patterns/page-travel.php:29
+msgid "Three places to stop between the mountains and the Mediterranean, with room in the day to miss a train."
+msgstr ""
+
+#: patterns/page-travel.php:33
+msgid "Follow the route"
+msgstr ""
+
+#: patterns/page-travel.php:79
+msgid "From lake to sea"
+msgstr ""
+
+#: patterns/page-travel.php:83
+msgid "Three stops south"
+msgstr ""
+
+#: patterns/page-travel.php:90
+#: patterns/story.php:34
+msgid "A forest and an alpine pasture above the green water of Gänglesee"
+msgstr ""
+
+#: patterns/page-travel.php:94
+msgid "Gänglesee, Liechtenstein"
+msgstr ""
+
+#: patterns/page-travel.php:98
+msgid "Start by the water at Steg. From the far bank, the little houses on the meadow almost disappear against the trees."
+msgstr ""
+
+#: patterns/page-travel.php:104
+#: patterns/story.php:38
+msgid "The pale spires of the Italian Dolomites seen from a grassy slope"
+msgstr ""
+
+#: patterns/page-travel.php:108
+msgid "The Dolomites, Italy"
+msgstr ""
+
+#: patterns/page-travel.php:112
+msgid "Leave an evening free for the peaks. The last of the sun turns the pale rock pink, then slips away in minutes."
+msgstr ""
+
+#: patterns/page-travel.php:118
+msgid "Pink bougainvillea above the blue sea at Capri"
+msgstr ""
+
+#: patterns/page-travel.php:122
+msgid "Capri, Italy"
+msgstr ""
+
+#: patterns/page-travel.php:126
+msgid "Walk uphill from the harbour before looking back. Find a patch of shade under the bougainvillea and watch the ferries come in."
+msgstr ""
+
+#: patterns/page-travel.php:134
+msgid "A wooden boat pulled up on the grass beside a small boathouse"
+msgstr ""
+
+#: patterns/page-travel.php:139
+msgid "Behind the map"
+msgstr ""
+
+#: patterns/page-travel.php:143
+msgid "Hi, I’m Theo."
+msgstr ""
+
+#: patterns/page-travel.php:147
+msgid "I take photographs from train windows and keep a paper timetable folded inside my notebook. On the back are the names of the swimming spots, village bakeries and overnight stops that made me get off a train early."
+msgstr ""
+
+#: patterns/story.php
+msgctxt "Pattern title"
+msgid "Photo essay"
+msgstr ""
+
+#: patterns/story.php
+msgctxt "Pattern description"
+msgid "A reading column with a quotation, a two-image gallery and a captioned landscape."
+msgstr ""
+
+#: patterns/story.php:15
+msgid "The first train was almost empty. I had a window seat, a warm paper bag from the bakery and two days to reach the other side of the mountains."
+msgstr ""
+
+#: patterns/story.php:19
+msgid "The first stop"
+msgstr ""
+
+#: patterns/story.php:23
+msgid "In the village I left my bag at the station and followed the road down to the lake. A thin strip of sun had reached the opposite shore. The benches on my side were still wet."
+msgstr ""
+
+#: patterns/story.php:28
+msgid "For a few minutes the only sound on the lake was the dip of a single oar."
+msgstr ""
+
+#: patterns/story.php:43
+msgid "Up the valley"
+msgstr ""
+
+#: patterns/story.php:47
+msgid "By noon the clouds had lifted. Through the trees I could see pale towers of rock, each one a little sharper than the last. I took the slower bus back, the one that stops at every farm."
+msgstr ""
+
+#: patterns/story.php:51
+msgid "The last light on the ridge, just before the clouds closed in."
+msgstr ""
+
+#: patterns/story.php:55
+msgid "On the train that evening I unfolded the map and drew a small circle around the lake. Next time I’ll bring a towel."
 msgstr ""
 
 #. translators: %s: search query

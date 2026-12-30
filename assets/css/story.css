@@ -1,0 +1,97 @@
+/* Shared by the editor and front end. All reading styles are opt-in. */
+.single .post-inner-content:has(> .entry-content > .is-style-activello-reading) .entry-title {
+	font-size: clamp(32px, 4vw, 58px);
+	font-style: normal;
+	line-height: 1.15;
+	letter-spacing: -0.045em;
+	text-wrap: balance;
+	max-width: 22ch;
+	margin: 0 auto 0.45em;
+}
+
+.wp-block-group.is-style-activello-reading {
+	max-width: 1060px;
+	margin-inline: auto;
+	font: 400 clamp(17px, 1.3vw, 19px)/1.85 Lora, Georgia, serif;
+	color: #35332f;
+	overflow-wrap: anywhere;
+}
+.is-style-activello-reading > :where(p, h2, h3, ul, ol, blockquote) {
+	max-width: 660px;
+	margin: 0 auto 1.35em;
+}
+.is-style-activello-reading > :is(h2, h3) {
+	margin: 1.4em auto 0.55em;
+	font: 400 clamp(27px, 3vw, 36px)/1.22 Lora, Georgia, serif;
+	letter-spacing: -0.035em;
+	text-transform: none;
+}
+.is-style-activello-reading > .act-opening {
+	font-size: 1.2em;
+	line-height: 1.6;
+	font-style: italic;
+}
+.is-style-activello-reading > .wp-block-image {
+	margin: 2em auto;
+}
+.is-style-activello-reading > .wp-block-image img {
+	width: 100%;
+	height: auto;
+}
+.is-style-activello-reading figure figcaption {
+	color: #55524c;
+	font: 400 14px/1.65 Lora, Georgia, serif;
+	margin-top: 0.75em;
+	text-align: start;
+}
+blockquote.wp-block-quote.is-style-activello-editorial {
+	position: static;
+	box-sizing: border-box;
+	max-width: 660px;
+	margin: 1.6em auto;
+	padding: 0.95em 0;
+	font: italic 400 clamp(23px, 2.4vw, 32px)/1.43 Lora, Georgia, serif;
+	color: #282722;
+	border: 0;
+	border-block: 1px solid #bcb6a9;
+	text-align: start;
+	text-wrap: pretty;
+	overflow-wrap: anywhere;
+}
+blockquote.wp-block-quote.is-style-activello-editorial::before,
+blockquote.wp-block-quote.is-style-activello-editorial::after {
+	content: none;
+}
+blockquote.wp-block-quote.is-style-activello-editorial p {
+	font: inherit;
+	margin: 0;
+}
+blockquote.wp-block-quote.is-style-activello-editorial p + p {
+	margin-top: 1em;
+}
+blockquote.wp-block-quote.is-style-activello-editorial cite {
+	display: block;
+	font: 400 14px/1.6 Montserrat, Arial, sans-serif;
+	margin-top: 1em;
+}
+.wp-block-gallery.has-nested-images.is-style-activello-spread {
+	--wp--style--unstable-gallery-gap: clamp(8px, 1.4vw, 20px);
+
+	gap: var(--wp--style--unstable-gallery-gap);
+	margin: 2em auto;
+}
+.wp-block-gallery.is-style-activello-spread.is-cropped figure.wp-block-image {
+	aspect-ratio: 4/5;
+}
+.wp-block-gallery.is-style-activello-spread figure.wp-block-image figcaption {
+	margin: 0;
+	color: white;
+	background: linear-gradient(transparent, rgb(0 0 0 / 80%));
+	padding: 2.5em 0.8em 0.7em;
+}
+@media (max-width: 530px) {
+	.wp-block-gallery.has-nested-images.is-style-activello-spread figure.wp-block-image:not(#individual-image) {
+		width: 100%;
+		aspect-ratio: 6/5;
+	}
+}
