@@ -155,6 +155,8 @@
 	}
 	.page-template-page-journal #activello-primary-menu {
 		grid-column: 1 / -1;
+		position: static;
+		padding: 0;
 		width: 100%;
 		margin: 0;
 	}
@@ -170,5 +172,6 @@
 	}
 	.page-template-page-journal .nav-search input {
 		flex: 1;
+		font-size: 16px;
 	}
 }

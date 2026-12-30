@@ -121,6 +121,7 @@ Unless otherwise specified, all other theme files, including the screenshot and 
 * Add a photo essay pattern, reading column, gallery and quotation styles with matching editor previews.
 * Bundle responsive local CC0 photography. Load journal and story styles on demand and omit the slider from the new page template.
 * Make featured stories usable on phones and keyboards, with pause controls and reduced-motion support. Keep repeated social menus in a row and distinguish footer links with an underline.
+* Keep the Journal search field reachable below expanded phone menus. Improve the contrast of tablet cover text, featured titles and focused links.
 * Keep the classic layouts, menus, widget areas, slider preferences and existing homepage selection.
 
 = 1.7.2 =

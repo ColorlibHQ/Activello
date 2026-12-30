@@ -404,6 +404,9 @@
 	.act-journal .act-deck {
 		padding: 34px 8%;
 	}
+	.act-travel .act-cover::after {
+		background: linear-gradient(90deg, rgb(6 22 33 / 79%), rgb(6 22 33 / 62%) 52%, transparent 92%);
+	}
 	.act-travel .act-deck {
 		max-width: 68%;
 	}

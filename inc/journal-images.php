@@ -69,7 +69,20 @@ function activello_journal_image_attributes( $content, $block ) {
 	if ( null === $image->get_attribute( 'srcset' ) ) {
 		$image->set_attribute( 'srcset', "{$base}{$slug}-{$small}.webp {$small}w, {$src} {$width}w" );
 		if ( null === $image->get_attribute( 'sizes' ) ) {
-			$image->set_attribute( 'sizes', 100 === $slot ? '100vw' : "(min-width: 740px) {$slot}vw, 100vw" );
+			$class = $block['attrs']['className'] ?? '';
+			$sizes = 100 === $slot ? '100vw' : "(min-width: 740px) {$slot}vw, 100vw";
+
+			// The same landscape fills the Travel cover but stops at the essay width.
+			if ( 'mountains' === $slug && 'activello-essay-landscape' === $class ) {
+				$sizes = '(min-width: 1060px) 1060px, 100vw';
+			} elseif ( 'pottery' === $slug && 'act-inset' === $class ) {
+				// Allow for object-fit: cover in the 40% portrait inset on phones.
+				$sizes = '(min-width: 740px) 21vw, 60vw';
+			} elseif ( 'stems' === $slug && 'act-cover-image' === $class ) {
+				$sizes = '(min-width: 740px) 37vw, 69vw';
+			}
+
+			$image->set_attribute( 'sizes', $sizes );
 		}
 	}
 

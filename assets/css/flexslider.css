@@ -188,7 +188,7 @@ html[xmlns] .slides {display: block;}
 	grid-area: 1 / 1;
 	align-self: end;
 	margin: 0 auto;
-	min-width: min(840px, 100%);
+	min-width: min(560px, 100%);
 	max-width: 100%;
 	padding: 64px 72px 0;
 	overflow-wrap: anywhere;
@@ -198,15 +198,20 @@ html[xmlns] .slides {display: block;}
 	content: "";
 	position: absolute;
 	z-index: -1;
-	inset: 0 0 -36%;
-	background: radial-gradient(ellipse closest-side, rgb(0 0 0 / 60%) 44%, transparent);
+	inset: 10px 24px -60px;
+	background: rgb(0 0 0 / 64%);
+	filter: blur(38px);
+	border-radius: 100px;
 }
 .activello-featured .flex-caption a {
 	pointer-events: auto;
 	color: #fff;
 }
-.activello-featured .flex-caption h2:hover {
-	color: inherit;
+@media (min-width: 769px) {
+	.flexslider.activello-featured .flex-caption a:is(:hover, :focus),
+	.flexslider.activello-featured .flex-caption h2:hover {
+		color: #fff;
+	}
 }
 .activello-featured .flex-caption > a {
 	display: inline-block;

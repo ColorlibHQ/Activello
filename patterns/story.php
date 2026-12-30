@@ -47,8 +47,8 @@
 <p><?php esc_html_e( 'By noon the clouds had lifted. Through the trees I could see pale towers of rock, each one a little sharper than the last. I took the slower bus back, the one that stops at every farm.', 'activello' ); ?></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/journal/mountains.webp' ); ?>" alt="<?php esc_attr_e( 'Sun breaking through cloud above a line of dark firs and distant snow peaks', 'activello' ); ?>"/><figcaption class="wp-element-caption"><?php esc_html_e( 'The last light on the ridge, just before the clouds closed in.', 'activello' ); ?></figcaption></figure>
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"activello-essay-landscape"} -->
+<figure class="wp-block-image size-full activello-essay-landscape"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/journal/mountains.webp' ); ?>" alt="<?php esc_attr_e( 'Sun breaking through cloud above a line of dark firs and distant snow peaks', 'activello' ); ?>"/><figcaption class="wp-element-caption"><?php esc_html_e( 'The last light on the ridge, just before the clouds closed in.', 'activello' ); ?></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
